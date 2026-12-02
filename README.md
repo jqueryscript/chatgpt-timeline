@@ -6,7 +6,7 @@ This repository is built as a clean reference for ChatGPT and GPT release histor
 
 > [Claude Timeline](https://github.com/jqueryscript/anthropic-claude-timeline)
 
-Last updated: November 24, 2026
+Last updated: December 2, 2026
 
 ## What This Timeline Covers
 
@@ -24,9 +24,19 @@ Last updated: November 24, 2026
 
 | Model or Product | Release Date | Key Highlight |
 |---|---:|---|
+| Codex CLI 0.173.0 | December 2, 2026 | Adds blocking pre-tool hooks, administrator controls for daemon updates, and more flexible terminal status lines. |
+| OpenAI and AWS expand Daybreak access | December 1, 2026 | Qualifying AWS customers gain access to GPT-6 Cyber, GPT-6 Sol, and GPT-6 Luna through Daybreak on Amazon Bedrock. |
+| Movie showtimes in ChatGPT | December 1, 2026 | Gradual U.S. rollout for Free, Go, Plus, and signed-out users, with local showtimes and links to Fandango. |
+| Digital gift cards in ChatGPT | December 1, 2026 | U.S. users can buy digital gift cards from Settings as the feature rolls out on web and desktop. |
+| Browser and desktop access in Codex Cloud | November 30, 2026 | Codex can use a cloud browser or desktop to test apps. Users can start without a repository and inspect results through private previews or SSH when enabled. |
+| Live event search in ChatGPT | November 30, 2026 | Gradual U.S. rollout for concerts, sports, comedy, and theater, with links to external ticket providers. |
+| GPT-6.2 updates the chat-latest API snapshot | November 24, 2026 | The API alias moves to the snapshot behind the Chat model for Plus, Pro, Business, and Enterprise. |
+| Healthcare model configurations in the OpenAI API | November 24, 2026 | The Responses API adds four healthcare configurations with a dedicated index of medical sources for web search. |
+| Codex CLI 0.172.0 | November 24, 2026 | Adds links to saved conversations, tab completion for slash command arguments, and per-tool approval reviewers for connected apps. |
 | GPT-6.2 in the Chat tab | November 23, 2026 | A version of GPT-6.2 Sol begins rolling out globally to Plus, Pro, Business, and Enterprise in the standard Chat tab. |
 | Shirudo | November 23, 2026 | OpenAI and Cisco release an open-source Linux runtime that applies temporary eBPF protections to running services. |
 | ChatGPT academic research grants open | November 23, 2026 | Eligible researchers can apply for free Plus access for themselves and up to two collaborators for up to 12 months. |
+| GPT-5.6 Sol and Terra retirement plans | November 23, 2026 | OpenAI targeted December 23 for retirement of GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work and Codex. |
 | Codex CLI 0.171.0 | November 20, 2026 | The terminal workspace is on by default, and the model catalog adds GPT-6.2 Astra and Sol with Sol selected by default. |
 | ChatGPT Space rolls out to Plus | November 20, 2026 | ChatGPT Plus users aged 18 or older can create and share pages and presentations as access rolls out worldwide. |
 | GPT-Live-1.1 in the API | November 19, 2026 | Full-duplex multilingual voice in the Live API, at $0.05 per active minute and $0.02 per minute in WebRTC standby. |
@@ -139,9 +149,21 @@ Last updated: November 24, 2026
 
 | Date | Milestone |
 |---:|---|
+| December 2, 2026 | [Codex CLI 0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0): Adds blocking pre-tool hooks, administrator controls for daemon updates, and more flexible terminal status lines. |
+| December 1, 2026 | [OpenAI and AWS expand Daybreak access](https://openai.com/index/openai-aws-reinvent-2026/): Qualifying AWS customers gain access to GPT-6 Cyber, GPT-6 Sol, and GPT-6 Luna through Daybreak on Amazon Bedrock. |
+| December 1, 2026 | [Movie showtimes in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Gradual U.S. rollout for Free, Go, Plus, and signed-out users, with local showtimes and links to Fandango. |
+| December 1, 2026 | [Digital gift cards in ChatGPT](https://help.openai.com/en/articles/20001491-buying-and-redeeming-openai-gift-cards): U.S. users can buy digital gift cards from Settings as the feature rolls out on web and desktop. |
+| November 30, 2026 | [Browser and desktop access in Codex Cloud](https://x.com/OpenAIDevs/status/2127535412822659537): Codex can use a cloud browser or desktop to test apps. Users can start without a repository and inspect results through private previews or SSH when enabled. |
+| November 30, 2026 | [Live event search in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Gradual U.S. rollout for concerts, sports, comedy, and theater, with links to external ticket providers. |
+| November 30, 2026 | [OpenAI proposes shared safety standards for superintelligence](https://openai.com/index/people-must-remain-in-control-of-the-future/): OpenAI proposed evolving limits on capabilities and safety requirements before systems cross successive capability thresholds. |
+| November 24, 2026 | [GPT-6.2 updates the chat-latest API snapshot](https://developers.openai.com/api/docs/changelog): The API alias moves to the snapshot behind the Chat model for Plus, Pro, Business, and Enterprise. |
+| November 24, 2026 | [Healthcare model configurations in the OpenAI API](https://developers.openai.com/api/docs/changelog): The Responses API adds four healthcare configurations with a dedicated index of medical sources for web search. |
+| November 24, 2026 | [Codex CLI 0.172.0](https://github.com/openai/codex/releases/tag/rust-v0.172.0): Adds links to saved conversations, tab completion for slash command arguments, and per-tool approval reviewers for connected apps. |
+| November 24, 2026 | [Exoplanet research with Astra and Codex](https://openai.com/index/searching-for-distant-planets-with-astra/): OpenAI reported how researchers used Astra and Codex to identify candidate signals in public Kepler telescope data. |
 | November 23, 2026 | [GPT-6.2 in the Chat tab](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): A version of GPT-6.2 Sol begins rolling out globally to Plus, Pro, Business, and Enterprise in the standard Chat tab. |
 | November 23, 2026 | [Shirudo](https://openai.com/index/introducing-shirudo/): OpenAI and Cisco release an open-source Linux runtime that applies temporary eBPF protections to running services. |
 | November 23, 2026 | [ChatGPT academic research grants open](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers): Eligible researchers can apply for free Plus access for themselves and up to two collaborators for up to 12 months. |
+| November 23, 2026 | [GPT-5.6 Sol and Terra retirement plans](https://help.openai.com/en/articles/9624314-model-release-notes): OpenAI targeted December 23 for retirement of GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work and Codex. |
 | November 22, 2026 | [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/): OpenAI publishes internal pretraining measurements and proposes perplexity as a shared measure of model progress. |
 | November 20, 2026 | [Codex CLI 0.171.0](https://github.com/openai/codex/releases/tag/rust-v0.171.0): The terminal workspace is on by default, and the model catalog adds GPT-6.2 Astra and Sol with Sol selected by default. |
 | November 20, 2026 | [ChatGPT Space rolls out to Plus](https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes): ChatGPT Plus users aged 18 or older can create and share pages and presentations as access rolls out worldwide. |
@@ -278,6 +300,54 @@ Last updated: November 24, 2026
 
 ## Latest ChatGPT, API, and OpenAI Updates
 
+### Codex CLI 0.173.0
+
+Codex CLI 0.173.0 arrived on December 2, 2026. A failed synchronous pre-tool hook can now block a command or MCP tool call. Administrators can disable scheduled and manual Codex daemon updates. Codex also shares MCP connections by default and adds alignment options for custom terminal status lines. [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.173.0)
+
+### OpenAI and AWS expand Daybreak access
+
+OpenAI expanded its AWS partnership on December 1, 2026. Qualifying AWS customers can access GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue on Amazon Bedrock. GPT-6.2 Cyber is listed as coming soon. Amazon Bedrock Managed Agents for OpenAI is in public preview.
+
+AWS customers in qualifying essential services industries can receive $50,000 each in OpenAI-funded AWS credits for Daybreak model use on Bedrock, from a pool of up to $25 million. The credits expire March 31, 2027. OpenAI and AWS also announced a joint engineering program for enterprises deploying AI in their AWS environments. [Announcement](https://openai.com/index/openai-aws-reinvent-2026/)
+
+### Movie showtimes in ChatGPT
+
+On December 1, 2026, ChatGPT began rolling out movie search in the United States for Free, Go, Plus, and signed-out users. Search by movie, theater, or location to compare showtimes. Ticket purchases take place on Fandango. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### Digital gift cards in ChatGPT
+
+On December 1, 2026, OpenAI began rolling out digital gift card purchases in the United States on ChatGPT web and desktop. When the option appears in Settings, buyers can choose an amount and design and send the card. Recipients can redeem the balance on ChatGPT web and use it for qualifying subscription or credit purchases. [Gift card details](https://help.openai.com/en/articles/20001491-buying-and-redeeming-openai-gift-cards)
+
+### Browser and desktop access in Codex Cloud
+
+On November 30, 2026, OpenAI announced browser and desktop access in Codex Cloud. When the tools are available for a task, Codex can open the app it is building in the cloud, test a feature, or reproduce an application bug. Users can open the app through a private HTTP preview when available or connect over SSH when enabled.
+
+The Default environment lets users start without a repository. For repository-based work, users can create an environment with a GitHub or GitLab repository. [OpenAI Developers announcement](https://x.com/OpenAIDevs/status/2127535412822659537) | [Cloud environment documentation](https://learn.chatgpt.com/docs/environments/cloud-environments)
+
+### Live event search in ChatGPT
+
+On November 30, 2026, ChatGPT began rolling out live event search in the United States. Users can look for concerts, sports, comedy, and theater by city or venue and buy tickets through the provider. The rollout covers free and paid users, with Teams, Business, and Enterprise excluded. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### OpenAI proposes shared safety standards for superintelligence
+
+On November 30, 2026, OpenAI proposed shared standards for frontier AI developers. The proposal calls for limits on how far AI capabilities should exceed human abilities. It also calls for developers to demonstrate adequate safeguards before crossing successive capability thresholds. [OpenAI proposal](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+
+### GPT-6.2 updates the chat-latest API snapshot
+
+OpenAI updated the chat-latest API snapshot on November 24, 2026, one day after GPT-6.2 began rolling out in the Chat tab. The alias tracks the Chat model for Plus, Pro, Business, and Enterprise. OpenAI recommends the GPT-6.2 model family for production API use. [API changelog](https://developers.openai.com/api/docs/changelog)
+
+### Healthcare model configurations in the OpenAI API
+
+OpenAI released four healthcare configurations in the Responses API on November 24, 2026: gpt-6.2-astra-healthcare, gpt-6.2-sol-healthcare, gpt-6-astra-healthcare, and gpt-6.1-sol-healthcare. When web search is enabled, they can search a dedicated medical index and cite sources. API organizations can use them without a ChatGPT for Healthcare workspace. [API changelog](https://developers.openai.com/api/docs/changelog)
+
+### Codex CLI 0.172.0
+
+Codex CLI 0.172.0 arrived on November 24, 2026. Thread links can open saved conversations and nested agents from search results or transcripts. The terminal adds tab completion for arguments to certain slash commands, and users can set an approval reviewer for individual connected app tools. [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.172.0)
+
+### Exoplanet research with Astra and Codex
+
+On November 24, 2026, OpenAI reported how researchers used Astra and Codex to search public data from the Kepler Space Telescope. The search recovered signals from known planets and identified candidate signals that require follow-up observations. [Research post](https://openai.com/index/searching-for-distant-planets-with-astra/)
+
 ### GPT-6.2 in the Chat tab
 
 On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings. Work and Codex continue to offer the Astra and Sol models introduced on November 17. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
@@ -295,6 +365,10 @@ In a controlled test, a shield generated with Codex protected a running Elastics
 ### ChatGPT academic research grants open
 
 Applications opened on November 23, 2026, for 50,000 grants on a first-come, first-served basis. Eligible research faculty and postdoctoral researchers can receive free ChatGPT Plus in a dedicated workspace for themselves and up to two eligible collaborators for up to 12 months. [Eligibility and application details](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers)
+
+### GPT-5.6 Sol and Terra retirement plans
+
+On November 23, 2026, OpenAI announced a target date of December 23 for retiring GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and Codex. GPT-5.6 Luna will remain in Work and Codex. OpenAI said Sol would remain accessible through Daybreak Blue and that workspaces with UAE inference residency would keep Terra for now. [Model release notes](https://help.openai.com/en/articles/9624314-model-release-notes)
 
 ### Perplexity and Intelligence
 
@@ -710,7 +784,7 @@ OpenAI also previewed [Ultrafast mode](https://openai.com/index/previewing-ultra
 
 ## Latest OpenAI Models
 
-On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings.
+On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings. The chat-latest API alias moved to the new Chat snapshot on November 24, 2026.
 
 GPT-Live-1.1 began rolling out in ChatGPT Voice on October 15, 2026, alongside the smaller Quip variant. The full model arrived in the Live API on November 19. OpenAI added optional WebRTC standby for both GPT-Live generations that day.
 
@@ -738,7 +812,7 @@ OpenAI divided the expanded Daybreak program into two access tiers. Daybreak Blu
 
 OpenAI reported that GPT-5.6-Cyber completed 95.0% of requests in its internal Advanced Cybersecurity Completion Rate evaluation, compared with 57.3% for GPT-5.5-Cyber. OpenAI assessed GPT-5.6-Cyber as High for cybersecurity capability but below its Critical threshold. Access requires approval and includes identity verification, account security, monitoring, approved-use restrictions, and legal attestations.
 
-OpenAI introduced GPT-5.6 Sol in limited preview on June 27, 2026. The GPT-5.6 series also includes Terra for balanced everyday work and Luna for fast, lower-cost workloads.
+OpenAI introduced GPT-5.6 Sol in limited preview on June 27, 2026. The GPT-5.6 series also includes Terra for balanced everyday work and Luna for fast, lower-cost workloads. OpenAI is targeting December 23, 2026, to retire Sol in Chat and Sol and Terra in Work and Codex. Luna will remain in Work and Codex.
 
 GPT-5.6 adds max reasoning effort for Sol and an ultra mode that can use subagents for complex work. OpenAI cites improved agentic capabilities in coding, biology, and cybersecurity, including Terminal-Bench 2.1, GeneBench v1, ExploitBench, and ExploitGym results. OpenAI says Sol did not cross the Cyber Critical threshold in the reported tests and that it used more than 700,000 A100-equivalent GPU hours for automated red teaming.
 
