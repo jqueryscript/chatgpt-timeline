@@ -2,11 +2,11 @@
 
 A public timeline of major OpenAI GPT model releases, ChatGPT product updates, and related OpenAI milestones.
 
-This repository is built as a clean reference for ChatGPT and GPT release history. It covers GPT-1, GPT-2, GPT-3, ChatGPT, GPT-4, GPT-4o, OpenAI reasoning models, GPT-5, Codex, Sora, ChatGPT Images, GPT-5.5, GPT-5.6, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna, GPT-6.1 Sol, dots, Space, Computer History, ChatGPT for Teens, Agents API, GPT-Live-1, and GPT-5.6-Cyber.
+This repository is built as a clean reference for ChatGPT and GPT release history. It covers GPT-1, GPT-2, GPT-3, ChatGPT, GPT-4, GPT-4o, OpenAI reasoning models, GPT-5, Codex, Sora, ChatGPT Images, GPT-5.5, GPT-5.6, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna, GPT-6.1 Sol, GPT-6.2, GPT-6.3 Astra, dots, Space, Computer History, ChatGPT for Teens, Agents API, GPT-Live-1, and GPT-5.6-Cyber.
 
 > [Claude Timeline](https://github.com/jqueryscript/anthropic-claude-timeline)
 
-Last updated: December 2, 2026
+Last updated: December 12, 2026
 
 ## What This Timeline Covers
 
@@ -24,6 +24,23 @@ Last updated: December 2, 2026
 
 | Model or Product | Release Date | Key Highlight |
 |---|---:|---|
+| GPT-6.3 Astra | December 11, 2026 | Flagship model for complex coding, visual design, and professional work in ChatGPT Work, Codex, and the API. |
+| Persistent mode for GPT-6.3 Astra | December 11, 2026 | Codex adds Persistent mode, and the Responses API beta gives Astra up to 24 hours per turn. |
+| Audio and video analysis with GPT-6.3 Astra | December 11, 2026 | Astra can inspect uploaded recordings in Work and Codex, with new audio and video capabilities in the API. |
+| Advanced and Standard Voice retire in ChatGPT | December 11, 2026 | GPT-Live becomes the default for ChatGPT Voice. Mobile live video and screen sharing continue to use Advanced Voice. |
+| Codex CLI 0.177.3 | December 11, 2026 | The bundled catalog defaults to GPT-6.3 Astra, with access through Amazon Bedrock and Google Vertex AI. |
+| Custom merchandise from ChatGPT Images | December 10, 2026 | A U.S. rollout adds ordering for products printed with newly generated ChatGPT images. |
+| Lab results and appointment search in ChatGPT | December 9, 2026 | U.S. rollout adds Labcorp and Quest Diagnostics connections in Health and appointment search via partner services. |
+| Codex CLI 0.175.0 | December 9, 2026 | Scripts can start or resume cloud tasks and stream results as JSON. |
+| ChatGPT dots get their own email addresses | December 8, 2026 | Pro and Business rollout begins globally. Enterprise admins can enable the preview, and Plus access is planned. |
+| Real Estate Agent plugin in ChatGPT | December 8, 2026 | The plugin helps agents prepare listings, compare properties, track deal deadlines, and draft client follow-ups. |
+| Codex CLI 0.174.0 | December 4, 2026 | Start or resume Codex Cloud chats from the terminal and browse local and cloud tasks together. |
+| Composer predictions leave beta | December 4, 2026 | ChatGPT Pro and Enterprise users can insert and edit suggested follow-up messages. |
+| Tax Checkup in ChatGPT | December 3, 2026 | The tool helps qualifying U.S. Free, Go, Plus, and Pro users organize tax information and estimate what they may owe or get back. |
+| Direct plugin editing in ChatGPT | December 3, 2026 | Users with edit permission can revise plugin instructions and reference files, rename plugins, and manage skills. |
+| GPT-5.6 Sol and Terra leave the Codex model picker | December 2, 2026 | Most users can no longer select the two models in new Codex threads. Existing threads begin switching on December 23. |
+| OpenAI and Salesforce expand ChatGPT workflows | December 2, 2026 | The expanded Salesforce plugin brings sales, marketing, and revenue workflows to ChatGPT and dots. |
+| ChatGPT dots expand to Plus and more regions | December 2, 2026 | Dots begin rolling out to Plus users aged 18 or older. Pro access expands to the EEA, UK, and Switzerland. |
 | Codex CLI 0.173.0 | December 2, 2026 | Adds blocking pre-tool hooks, administrator controls for daemon updates, and more flexible terminal status lines. |
 | OpenAI and AWS expand Daybreak access | December 1, 2026 | Qualifying AWS customers gain access to GPT-6 Cyber, GPT-6 Sol, and GPT-6 Luna through Daybreak on Amazon Bedrock. |
 | Movie showtimes in ChatGPT | December 1, 2026 | Gradual U.S. rollout for Free, Go, Plus, and signed-out users, with local showtimes and links to Fandango. |
@@ -149,6 +166,33 @@ Last updated: December 2, 2026
 
 | Date | Milestone |
 |---:|---|
+| December 11, 2026 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Flagship model for complex coding, visual design, and professional work in ChatGPT Work, Codex, and the API. |
+| December 11, 2026 | [Persistent mode for GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/persistent-reasoning): Codex adds Persistent mode, and the Responses API beta gives Astra up to 24 hours per turn. |
+| December 11, 2026 | [Audio and video analysis with GPT-6.3 Astra](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Astra can inspect uploaded recordings in Work and Codex, with new audio and video capabilities in the API. |
+| December 11, 2026 | [Advanced and Standard Voice retire in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): GPT-Live becomes the default for ChatGPT Voice. Mobile live video and screen sharing continue to use Advanced Voice. |
+| December 11, 2026 | [Codex CLI 0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3): The bundled catalog defaults to GPT-6.3 Astra, with access through Amazon Bedrock and Google Vertex AI. |
+| December 11, 2026 | [New healthcare model configurations in the Responses API](https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api): Adds healthcare configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna. |
+| December 11, 2026 | [Text watermarking controls in the Admin API](https://developers.openai.com/api/docs/changelog): Organizations with watermarking access can set which models use it and override the default by project. |
+| December 10, 2026 | [Custom merchandise from ChatGPT Images](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): A U.S. rollout adds ordering for products printed with newly generated ChatGPT images. |
+| December 10, 2026 | [CryoAnalysisBench](https://openai.com/index/reconstructing-molecular-structures-with-ai/): OpenAI and Ligo Biosciences introduced a benchmark for AI analysis of cryo-electron microscopy data. |
+| December 9, 2026 | [Lab results and appointment search in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): U.S. rollout adds Labcorp and Quest Diagnostics connections in Health and appointment search via partner services. |
+| December 9, 2026 | [Codex CLI 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0): Scripts can start or resume cloud tasks and stream results as JSON. |
+| December 9, 2026 | [ChatGPT adds earlier safety interventions](https://openai.com/index/violence-interventions-in-chatgpt/): New safeguards can warn users, end a conversation, or temporarily pause account access when risk escalates. |
+| December 8, 2026 | [ChatGPT dots get their own email addresses](https://x.com/ChatGPT/status/2130424188087533570): Pro and Business rollout begins globally. Enterprise admins can enable the preview, and Plus access is planned. |
+| December 8, 2026 | [Real Estate Agent plugin in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): The plugin helps agents prepare listings, compare properties, track deal deadlines, and draft client follow-ups. |
+| December 6, 2026 | [OpenAI Java SDK 5.0](https://github.com/openai/openai-java/releases/tag/v5.0.0): The major release adds a standalone Responses API package, updates runtime dependencies, and removes retired APIs. |
+| December 4, 2026 | [Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0): Start or resume Codex Cloud chats from the terminal and browse local and cloud tasks together. |
+| December 4, 2026 | [Composer predictions leave beta](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): ChatGPT Pro and Enterprise users can insert and edit suggested follow-up messages. |
+| December 4, 2026 | [Organization settings in the OpenAI Admin API](https://developers.openai.com/api/docs/changelog): Admins can update the organization profile, choose optional service tiers, and control project API key creation. |
+| December 3, 2026 | [Tax Checkup in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): The tool helps qualifying U.S. Free, Go, Plus, and Pro users organize tax information and estimate what they may owe or get back. |
+| December 3, 2026 | [Direct plugin editing in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Users with edit permission can revise plugin instructions and reference files, rename plugins, and manage skills. |
+| December 3, 2026 | [OpenAI API health alerts](https://developers.openai.com/api/docs/guides/health-alerts): API users can configure notifications for metric thresholds or specific events. |
+| December 3, 2026 | [Periodic sign-in controls](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes): Global admins can set how often members on verified domains sign in across ChatGPT, the API Platform, Ads, and Admin Console. |
+| December 3, 2026 | [OpenAI describes how it measures model alignment](https://openai.com/index/how-we-measure-alignment/): OpenAI outlines how it combines static evaluations, monitoring during training and deployment, and adversarial audits. |
+| December 2, 2026 | [GPT-5.6 Sol and Terra leave the Codex model picker](https://learn.chatgpt.com/docs/changelog#retiring-gpt-5-6-sol-and-terra-in-codex): Most users can no longer select the two models in new Codex threads. Existing threads begin switching on December 23. |
+| December 2, 2026 | [OpenAI and Salesforce expand ChatGPT workflows](https://openai.com/index/expanding-our-salesforce-partnership/): The expanded Salesforce plugin brings sales, marketing, and revenue workflows to ChatGPT and dots. |
+| December 2, 2026 | [OpenAI Go SDK 4.0](https://github.com/openai/openai-go/releases/tag/v4.0.0): The major release adds base64 embeddings, updates request handling and webhook verification, and removes retired APIs. |
+| December 2, 2026 | [ChatGPT dots expand to Plus and more regions](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/): Dots begin rolling out to Plus users aged 18 or older. Pro access expands to the EEA, UK, and Switzerland. |
 | December 2, 2026 | [Codex CLI 0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0): Adds blocking pre-tool hooks, administrator controls for daemon updates, and more flexible terminal status lines. |
 | December 1, 2026 | [OpenAI and AWS expand Daybreak access](https://openai.com/index/openai-aws-reinvent-2026/): Qualifying AWS customers gain access to GPT-6 Cyber, GPT-6 Sol, and GPT-6 Luna through Daybreak on Amazon Bedrock. |
 | December 1, 2026 | [Movie showtimes in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Gradual U.S. rollout for Free, Go, Plus, and signed-out users, with local showtimes and links to Fandango. |
@@ -173,7 +217,7 @@ Last updated: December 2, 2026
 | November 19, 2026 | [ChatGPT Health expands to Android and desktop](https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes): Health adds Android Health Connect support and begins rolling out on desktop, in dots, and in sites. |
 | November 19, 2026 | [SSO exemptions for external workspace members](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes): Enterprise, Edu, and Healthcare workspace owners can manage single sign-on exemptions for external members. |
 | November 19, 2026 | [Performance Factory](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/): OpenAI described how it uses Codex to investigate ChatGPT performance regressions and verify recovery after engineers deploy fixes. |
-| November 18, 2026 | [Self-serve regional data residency for API projects](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes): Eligible API organization owners can choose a fixed region or enable per-request residency when creating a project, without a separate Zero Data Retention application. |
+| November 18, 2026 | [Self-serve regional data residency for API projects](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes): OpenAI announced self-serve regional data residency for new API projects. New self-serve setups are currently on hold. |
 | November 18, 2026 | [Live Dictation in ChatGPT](https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes): Dictation transcribes speech as you talk, and OpenAI removed the 10-minute recording limit. |
 | November 18, 2026 | [Accounting plugin in ChatGPT](https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes): The desktop plugin helps reconcile transactions, draft invoice entries, and prepare month-end reports. |
 | November 18, 2026 | [Le Figaro partnership](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/): The partnership will bring summaries and excerpts from Le Figaro reporting and archives to ChatGPT, with links to the original articles. |
@@ -300,6 +344,98 @@ Last updated: December 2, 2026
 
 ## Latest ChatGPT, API, and OpenAI Updates
 
+### GPT-6.3 Astra
+
+GPT-6.3 Astra launched on December 11, 2026. The model improves complex coding, visual design, and analysis across documents, images, and recordings. OpenAI reports a 67.3% score on Terminal-Bench 4.1 at $4.40 per task, compared with 65.8% at $49.98 for Claude Fable 5.2 in the same comparison. [Announcement](https://openai.com/index/introducing-gpt-6-3-astra/)
+
+Access is rolling out in ChatGPT Work and Codex for Plus, Pro, Business, Enterprise, and Edu. In Work, select GPT-6.3 Astra from the model picker. In Codex, use the app's model picker or /model in the CLI. OpenAI announced three times the GPT-6.2 Astra usage allowance for Plus, Pro, and Business. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+Use `gpt-6.3-astra` in the Responses or Chat Completions API. Standard rates stay at $8 for input, $0.40 for cached input, and $40 for output per million tokens. Above 272,000 input tokens, the entire request uses long-context rates of $16 for input, $0.80 for cached input, and $60 for output per million tokens. The model has a 1,050,000-token context window and can generate up to 128,000 output tokens. OpenAI reports 25% faster serving in Standard and Fast modes. [API model documentation](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
+
+OpenAI rates GPT-6.3 Astra Critical for cybersecurity capability and High for biological and chemical capability and AI self-improvement. It expanded safety checks for audio and video uploads. In some alignment tests, the model was more likely than GPT-6.2 Astra to continue after a warning or act beyond the user's request. [System card](https://deploymentsafety.openai.com/gpt-6-3-astra)
+
+### Persistent mode for GPT-6.3 Astra
+
+Persistent mode gives GPT-6.3 Astra time to use tools, check its results, and retry approaches on long tasks. Turn it on in Codex settings. In the Responses API beta, each turn can run for up to 24 hours. [Persistent reasoning documentation](https://developers.openai.com/api/docs/guides/persistent-reasoning)
+
+### Audio and video analysis with GPT-6.3 Astra
+
+GPT-6.3 Astra can analyze an uploaded recording for details such as overlapping speech, background noise, or what changed on screen at a specific time. The features are rolling out in ChatGPT Work and Codex on Plus, Pro, Business, and Enterprise. Access can vary by client and workspace settings. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+The Responses API accepts audio directly and offers a video tool that can revisit portions of a recording to inspect frames or listen to the audio. OpenAI also announced audio and video understanding through the Agents API. [API changelog](https://developers.openai.com/api/docs/changelog)
+
+### Advanced and Standard Voice retire in ChatGPT
+
+ChatGPT retired the standalone Advanced and Standard Voice modes on December 11, 2026, and made GPT-Live the default for voice conversations. Live camera and screen sharing on iOS and Android continue to use Advanced Voice for subscribers with access to those features. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### Codex CLI 0.177.3
+
+Codex CLI 0.177.3 made GPT-6.3 Astra the default in its bundled model catalog and added it to the Amazon Bedrock and Google Vertex AI catalogs. [0.177.3 release notes](https://github.com/openai/codex/releases/tag/rust-v0.177.3) The 0.177.0 release the same day added plugin autocomplete in Cloud and preserved live output and editor state when switching conversations or tasks. [0.177.0 release notes](https://github.com/openai/codex/releases/tag/rust-v0.177.0)
+
+### New healthcare model configurations in the Responses API
+
+The Responses API added healthcare configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna. With web search enabled, these configurations can search a dedicated healthcare index. Access depends on the model and the API organization. [Healthcare model configurations](https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api)
+
+### Custom merchandise from ChatGPT Images
+
+ChatGPT began rolling out merchandise ordering in the U.S. for newly generated images in Instant. An image's Shop option opens a product preview, and Fourthwall handles checkout, printing, and shipping. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### Lab results and appointment search in ChatGPT
+
+ChatGPT began rolling out Labcorp and Quest Diagnostics connections in Health for Free, Go, Plus, and Pro users in the U.S. Users can review changes in their lab results over time. ChatGPT can also find available doctor or lab appointments and link to Zocdoc or the lab's website for booking. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### Codex CLI 0.175.0
+
+Codex CLI 0.175.0 added `codex exec --cloud` for scripts that start or resume Codex Cloud tasks. It can stream structured JSON output. The /diff command also gained a worktree-wide view of staged, unstaged, and untracked changes. [Codex CLI release](https://github.com/openai/codex/releases/tag/rust-v0.175.0)
+
+### ChatGPT adds earlier safety interventions
+
+OpenAI and Moonshot described new ChatGPT safeguards on December 9, 2026. Depending on the risk, ChatGPT can show a warning, end a conversation, or temporarily pause access to the account. [OpenAI announcement](https://openai.com/index/violence-interventions-in-chatgpt/)
+
+### ChatGPT dots get their own email addresses
+
+On December 8, 2026, OpenAI began rolling out dedicated dot email addresses globally to ChatGPT Pro and Business. Enterprise admins can turn on email during the preview. Plus access is coming soon.
+
+Ask your dot to set up an address or open its profile on web or desktop. Send a task, forward a thread or attachment, or CC the dot. It takes instructions from the address on your ChatGPT account and can reply to the people you include. Setup requires no inbox connection. [ChatGPT announcement](https://x.com/ChatGPT/status/2130424188087533570) | [Dot email setup](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email)
+
+### Real Estate Agent plugin in ChatGPT
+
+On December 8, 2026, OpenAI added the Real Estate Agent plugin for residential real estate work. It is available on web and desktop for Plus, Pro, Business Standard, and Business Premium. Some workflows require an app connection. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### Codex CLI 0.174.0
+
+Codex CLI 0.174.0 arrived on December 4, 2026. Use `codex --cloud` to start a cloud chat or `codex resume --cloud` to reopen one. The Agent Command Center lists local and connected cloud tasks, and `/status` shows usage, rate limits, and permissions. [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.174.0)
+
+### Composer predictions leave beta
+
+On December 4, 2026, composer predictions left beta for ChatGPT Pro and Enterprise. After a reply, the composer can suggest a follow-up message. Press Tab on desktop or web to insert it, or Space on mobile where available. You can edit it before sending.
+
+Predictions are available in local and SSH threads in Codex desktop for Enterprise and for personal Pro users aged 18 or older where the feature is offered. OpenAI is expanding Pro access to Codex Cloud threads and ChatGPT Work. Generating a suggestion uses no credits or message allowance. Normal limits apply when you send a message. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | [Enterprise release notes](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
+
+### Tax Checkup in ChatGPT
+
+On December 3, 2026, OpenAI began rolling out Tax Checkup in the Chat tab for qualifying U.S. Free, Go, Plus, and Pro users. The tool helps organize information, estimate taxes owed or a refund, and identify potential tax breaks. Users file their returns and make payments outside the tool. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### Direct plugin editing in ChatGPT
+
+On December 3, 2026, ChatGPT added a visual editor for plugins. Users with edit permission can open a plugin from the Plugins menu and update its instructions, files, description, or skills. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### GPT-5.6 Sol and Terra leave the Codex model picker
+
+On December 2, 2026, Codex removed GPT-5.6 Sol and Terra from the model picker for most users. Existing threads can continue on those models until December 23. Starting that day, the next message in an affected thread switches GPT-5.6 Sol to GPT-6.2 Sol or GPT-5.6 Terra to GPT-6.1 Terra. [Release notes](https://learn.chatgpt.com/docs/changelog#retiring-gpt-5-6-sol-and-terra-in-codex)
+
+### OpenAI and Salesforce expand ChatGPT workflows
+
+On December 2, 2026, OpenAI and Salesforce announced an expanded plugin for account research, campaign analysis, and quote preparation. ChatGPT Business and Enterprise admins can enable the plugin and control write access. Salesforce applies existing permissions and approvals to proposed updates. [Announcement](https://openai.com/index/expanding-our-salesforce-partnership/)
+
+### ChatGPT dots expand to Plus and more regions
+
+On December 2, 2026, OpenAI began rolling out dots to ChatGPT Plus users aged 18 or older across supported ChatGPT regions. Pro users aged 18 or older in the European Economic Area, the United Kingdom, and Switzerland gained access the same day. Both Business seat types include dots. Dots are on by default in Enterprise workspaces.
+
+The new Activity view shows what your dot is working on and what it monitors in the background. You can follow its cloud computer activity in the conversation and approve sign-ins with saved credentials. U.S. Plus and Pro users who qualify for ChatGPT Wallet can approve purchases once they have a dot. The updated mobile layout is rolling out to Plus, Pro, and Business, with pinned features and a More tab. Your dot can already take calls in ChatGPT or through Apple CarPlay. Text access via iMessage or RCS is available to qualifying Pro users. In-meeting assistance is in development. [Dots Privacy Center](https://openai.com/security-and-privacy/dots-privacy/)
+
+Plus, Pro, and Business plans include dots with temporarily higher usage limits. Enterprise workspaces can try dots at no additional charge through January 13, 2027. Billing for dots starts January 14. Work and Codex tasks started by a dot count toward existing plan allowances and are billed at existing rates where applicable. [Announcement](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)
+
 ### Codex CLI 0.173.0
 
 Codex CLI 0.173.0 arrived on December 2, 2026. A failed synchronous pre-tool hook can now block a command or MCP tool call. Administrators can disable scheduled and manual Codex daemon updates. Codex also shares MCP connections by default and adds alignment options for custom terminal status lines. [Release notes](https://github.com/openai/codex/releases/tag/rust-v0.173.0)
@@ -334,7 +470,7 @@ On November 30, 2026, OpenAI proposed shared standards for frontier AI developer
 
 ### GPT-6.2 updates the chat-latest API snapshot
 
-OpenAI updated the chat-latest API snapshot on November 24, 2026, one day after GPT-6.2 began rolling out in the Chat tab. The alias tracks the Chat model for Plus, Pro, Business, and Enterprise. OpenAI recommends the GPT-6.2 model family for production API use. [API changelog](https://developers.openai.com/api/docs/changelog)
+OpenAI updated the chat-latest API snapshot on November 24, 2026, one day after GPT-6.2 began rolling out in the Chat tab. The alias tracks the Chat model for Plus, Pro, Business, and Enterprise. At the time, OpenAI recommended the GPT-6.2 model family for production API use. [API changelog](https://developers.openai.com/api/docs/changelog)
 
 ### Healthcare model configurations in the OpenAI API
 
@@ -350,7 +486,7 @@ On November 24, 2026, OpenAI reported how researchers used Astra and Codex to se
 
 ### GPT-6.2 in the Chat tab
 
-On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings. Work and Codex continue to offer the Astra and Sol models introduced on November 17. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings. The November 23 rollout applied to Chat. Astra and Sol had already arrived in Work and Codex on November 17. [Release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
 The Chat version follows more complex instructions, answers harder web questions, and picks up finer details in shared images. It can also suggest a follow-up, such as tracking a price. In OpenAI’s Chat evaluations, GPT-6.2 scored 71.7% on image understanding and 78.1% on difficult instructions, compared with 47.4% and 62.5% for GPT-6. It scored 65% on expert tasks at the lowest reasoning setting tested, up from 52%, and 64.5% on OpenAI’s internal BrowseComp test at Extra High, up from 54.4%.
 
@@ -396,7 +532,7 @@ GPT-Live-1 and GPT-Live-1.1 WebRTC sessions can enter standby after a configurab
 
 ### ChatGPT mobile redesign
 
-On November 19, 2026, OpenAI began rolling out a redesigned ChatGPT mobile app. The new tab bar includes a dedicated dot tab and lets users pin features such as Codex, Projects, and Images. The rollout starts in regions where dots are available, with eligible Pro users aged 18 or older and a small group of eligible Plus users. It excludes the European Economic Area, the United Kingdom, Switzerland, and Korea. [Source](https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes)
+On November 19, 2026, OpenAI began rolling out a redesigned ChatGPT mobile app. The new tab bar includes a dedicated dot tab and lets users pin features such as Codex, Projects, and Images. The initial rollout reached Pro users aged 18 or older and a small group of Plus users in regions where dots were available at the time. It initially excluded the European Economic Area, the United Kingdom, Switzerland, and Korea. [Source](https://help-lb.openai.com/en/articles/6825453-chatgpt-release-notes)
 
 ### ChatGPT Health expands to Android and desktop
 
@@ -460,7 +596,7 @@ On November 16, 2026, OpenAI added the CSAM Image Classifier to its Moderations 
 
 ### ChatGPT Wallet
 
-U.S. ChatGPT Pro subscribers aged 18 or older can authorize purchases by their dot with an eligible U.S.-issued card and U.S. billing address as access rolls out. ChatGPT Wallet began rolling out in dots on November 13, 2026. Users review the merchant, items, total, and selected card, then approve each purchase with a security check such as Face ID or a fingerprint scan. The payment network supplies a token so the merchant and agent never receive the actual card details. Eligible card rewards and dispute protections still apply. OpenAI developed Wallet with American Express, Chase, Mastercard, and Visa. Some merchants may decline agent purchases. Check the merchant confirmation to see whether the order went through. [Announcement](https://openai.com/index/introducing-chatgpt-wallet/)
+ChatGPT Wallet began rolling out on November 13, 2026, to U.S. ChatGPT Pro subscribers aged 18 or older with a qualifying U.S.-issued card and U.S. billing address. OpenAI added Plus access on December 2 for U.S. users who qualify for Wallet and have a dot. Users review the merchant, items, total, and selected card, then approve each purchase with a security check such as Face ID or a fingerprint scan. The payment network supplies a token so the merchant and agent never receive the actual card details. Eligible card rewards and dispute protections still apply. OpenAI developed Wallet with American Express, Chase, Mastercard, and Visa. Some merchants may decline agent purchases. Check the merchant confirmation to see whether the order went through. [Announcement](https://openai.com/index/introducing-chatgpt-wallet/)
 
 ### Email address changes in Admin Console
 
@@ -782,7 +918,13 @@ Users choose which apps and websites can contribute. Computer History records in
 
 OpenAI also previewed [Ultrafast mode](https://openai.com/index/previewing-ultrafast/) for GPT-5.6 Sol on August 14, 2026. The mode can run GPT-5.6 Sol at up to 14 times the speed.
 
+## Shared ChatGPT and Codex usage allowance
+
+OpenAI says Plus, Pro, and Business plans will move to a shared token allowance across ChatGPT and Codex starting in December 2026. Instant chat uses none of that allowance. [Usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+
 ## Latest OpenAI Models
+
+GPT-6.3 Astra began rolling out on December 11, 2026, in ChatGPT Work and Codex, and launched in the OpenAI API. The flagship model improves coding and visual design, analyzes uploaded audio and video, and adds Persistent mode for long tasks in Codex and the Responses API. Standard API token prices match GPT-6.2 Astra.
 
 On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings. The chat-latest API alias moved to the new Chat snapshot on November 24, 2026.
 
