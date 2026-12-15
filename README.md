@@ -6,7 +6,7 @@ This repository is built as a clean reference for ChatGPT and GPT release histor
 
 > [Claude Timeline](https://github.com/jqueryscript/anthropic-claude-timeline)
 
-Last updated: December 12, 2026
+Last updated: December 15, 2026
 
 ## What This Timeline Covers
 
@@ -24,6 +24,8 @@ Last updated: December 12, 2026
 
 | Model or Product | Release Date | Key Highlight |
 |---|---:|---|
+| Skydive for Mac | December 14, 2026 | Voice and text commands let ChatGPT click, type, and navigate Mac apps. |
+| Chat and Work merge in ChatGPT | December 14, 2026 | One conversation can now cover quick questions, file editing, and tasks on the web. |
 | GPT-6.3 Astra | December 11, 2026 | Flagship model for complex coding, visual design, and professional work in ChatGPT Work, Codex, and the API. |
 | Persistent mode for GPT-6.3 Astra | December 11, 2026 | Codex adds Persistent mode, and the Responses API beta gives Astra up to 24 hours per turn. |
 | Audio and video analysis with GPT-6.3 Astra | December 11, 2026 | Astra can inspect uploaded recordings in Work and Codex, with new audio and video capabilities in the API. |
@@ -166,6 +168,8 @@ Last updated: December 12, 2026
 
 | Date | Milestone |
 |---:|---|
+| December 14, 2026 | [Skydive for Mac](https://openai.com/index/meet-skydive/): Voice and text commands let ChatGPT click, type, and navigate Mac apps. |
+| December 14, 2026 | [Chat and Work merge in ChatGPT](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt): One conversation can now cover quick questions, file editing, and tasks on the web. |
 | December 11, 2026 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Flagship model for complex coding, visual design, and professional work in ChatGPT Work, Codex, and the API. |
 | December 11, 2026 | [Persistent mode for GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/persistent-reasoning): Codex adds Persistent mode, and the Responses API beta gives Astra up to 24 hours per turn. |
 | December 11, 2026 | [Audio and video analysis with GPT-6.3 Astra](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Astra can inspect uploaded recordings in Work and Codex, with new audio and video capabilities in the API. |
@@ -344,11 +348,23 @@ Last updated: December 12, 2026
 
 ## Latest ChatGPT, API, and OpenAI Updates
 
+### Skydive for Mac
+
+Skydive began rolling out on December 14, 2026, in the ChatGPT app for macOS. Pro users outside the European Economic Area, Switzerland, and the UK can use it. Business users with Premium seats have access worldwide. [Announcement](https://openai.com/index/meet-skydive/)
+
+Select Skydive in the sidebar and grant screen access and control permissions. You can ask it to point out a setting or change it for you. Move the mouse to take over. Skydive pauses for review before certain actions, such as sending a message.
+
+### Chat and Work merge in ChatGPT
+
+On December 14, 2026, ChatGPT began replacing the Chat and Work tabs with a single conversation on web, desktop, and mobile for Plus, Pro, and Business users. Enterprise administrators can choose which roles join the beta. Codex remains separate in the desktop app. [ChatGPT guide](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt)
+
+ChatGPT can switch from Instant to higher reasoning automatically. To choose a level yourself, select the model name in the message box. At Medium or higher, ChatGPT can create and edit files in the cloud and use its browser to complete tasks on the web.
+
 ### GPT-6.3 Astra
 
 GPT-6.3 Astra launched on December 11, 2026. The model improves complex coding, visual design, and analysis across documents, images, and recordings. OpenAI reports a 67.3% score on Terminal-Bench 4.1 at $4.40 per task, compared with 65.8% at $49.98 for Claude Fable 5.2 in the same comparison. [Announcement](https://openai.com/index/introducing-gpt-6-3-astra/)
 
-Access is rolling out in ChatGPT Work and Codex for Plus, Pro, Business, Enterprise, and Edu. In Work, select GPT-6.3 Astra from the model picker. In Codex, use the app's model picker or /model in the CLI. OpenAI announced three times the GPT-6.2 Astra usage allowance for Plus, Pro, and Business. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+The initial rollout covered ChatGPT Work and Codex on Plus, Pro, Business, Enterprise, and Edu. In the unified ChatGPT interface, select the model name in the message box and move the slider to GPT-6.3 Astra. In Codex, use the app's model picker or /model in the CLI. OpenAI announced three times the GPT-6.2 Astra usage allowance for Plus, Pro, and Business. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
 Use `gpt-6.3-astra` in the Responses or Chat Completions API. Standard rates stay at $8 for input, $0.40 for cached input, and $40 for output per million tokens. Above 272,000 input tokens, the entire request uses long-context rates of $16 for input, $0.80 for cached input, and $60 for output per million tokens. The model has a 1,050,000-token context window and can generate up to 128,000 output tokens. OpenAI reports 25% faster serving in Standard and Fast modes. [API model documentation](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
 
@@ -920,11 +936,13 @@ OpenAI also previewed [Ultrafast mode](https://openai.com/index/previewing-ultra
 
 ## Shared ChatGPT and Codex usage allowance
 
-OpenAI says Plus, Pro, and Business plans will move to a shared token allowance across ChatGPT and Codex starting in December 2026. Instant chat uses none of that allowance. [Usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+On Plus, Pro, and Business, ChatGPT and Codex share one allowance. Instant text chats remain unlimited even after you reach the limit. Check Settings > Usage for your balance and reset time. [Usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
 
 ## Latest OpenAI Models
 
 GPT-6.3 Astra began rolling out on December 11, 2026, in ChatGPT Work and Codex, and launched in the OpenAI API. The flagship model improves coding and visual design, analyzes uploaded audio and video, and adds Persistent mode for long tasks in Codex and the Responses API. Standard API token prices match GPT-6.2 Astra.
+
+On December 14, 2026, ChatGPT began combining Chat and Work in one conversation. The new model slider offers GPT-6.2 Sol and GPT-6.3 Astra. On the Mac, Skydive also began rolling out for voice and text control of desktop apps.
 
 On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings. The chat-latest API alias moved to the new Chat snapshot on November 24, 2026.
 
