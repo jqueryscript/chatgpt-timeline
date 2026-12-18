@@ -6,7 +6,7 @@ This repository is built as a clean reference for ChatGPT and GPT release histor
 
 > [Claude Timeline](https://github.com/jqueryscript/anthropic-claude-timeline)
 
-Last updated: December 15, 2026
+Last updated: December 18, 2026
 
 ## What This Timeline Covers
 
@@ -24,17 +24,23 @@ Last updated: December 15, 2026
 
 | Model or Product | Release Date | Key Highlight |
 |---|---:|---|
+| GPT-Live-1.2 and Quip | December 18, 2026 | GPT-Live adds real-time camera and screen input in ChatGPT on iOS and Android. Free and Go get audio-only Quip. |
+| GPT-Live-1.2 in the API | December 18, 2026 | The Live API adds video input over WebRTC and a setting for how soon the model speaks during a pause. |
+| ChatGPT dots on Apple Watch | December 17, 2026 | Adults with an active dot on Plus, Pro, or Business can message and call it from a watch running watchOS 26 or later, subject to account and workspace settings. |
+| Codex CLI 0.179.0 | December 17, 2026 | Adds a focused conversation view, Vim-style transcript navigation, and pinned cloud tasks. |
+| Dot email rolls out to ChatGPT Plus | December 15, 2026 | Plus users with access can give their dot an email address and send it tasks, threads, and attachments. |
+| Self-serve API fine-tuning shuts down | December 15, 2026 | New jobs and job history are gone. Existing fine-tuned models can still run inference until their base models shut down. |
 | Skydive for Mac | December 14, 2026 | Voice and text commands let ChatGPT click, type, and navigate Mac apps. |
 | Chat and Work merge in ChatGPT | December 14, 2026 | One conversation can now cover quick questions, file editing, and tasks on the web. |
 | GPT-6.3 Astra | December 11, 2026 | Flagship model for complex coding, visual design, and professional work in ChatGPT Work, Codex, and the API. |
 | Persistent mode for GPT-6.3 Astra | December 11, 2026 | Codex adds Persistent mode, and the Responses API beta gives Astra up to 24 hours per turn. |
 | Audio and video analysis with GPT-6.3 Astra | December 11, 2026 | Astra can inspect uploaded recordings in Work and Codex, with new audio and video capabilities in the API. |
-| Advanced and Standard Voice retire in ChatGPT | December 11, 2026 | GPT-Live becomes the default for ChatGPT Voice. Mobile live video and screen sharing continue to use Advanced Voice. |
+| Advanced and Standard Voice retire in ChatGPT | December 11, 2026 | GPT-Live becomes the default for ChatGPT Voice. Advanced Voice still handled mobile video and screen sharing at the time. |
 | Codex CLI 0.177.3 | December 11, 2026 | The bundled catalog defaults to GPT-6.3 Astra, with access through Amazon Bedrock and Google Vertex AI. |
 | Custom merchandise from ChatGPT Images | December 10, 2026 | A U.S. rollout adds ordering for products printed with newly generated ChatGPT images. |
 | Lab results and appointment search in ChatGPT | December 9, 2026 | U.S. rollout adds Labcorp and Quest Diagnostics connections in Health and appointment search via partner services. |
 | Codex CLI 0.175.0 | December 9, 2026 | Scripts can start or resume cloud tasks and stream results as JSON. |
-| ChatGPT dots get their own email addresses | December 8, 2026 | Pro and Business rollout begins globally. Enterprise admins can enable the preview, and Plus access is planned. |
+| ChatGPT dots get their own email addresses | December 8, 2026 | Pro and Business rollout begins globally. Enterprise admins can enable the preview. |
 | Real Estate Agent plugin in ChatGPT | December 8, 2026 | The plugin helps agents prepare listings, compare properties, track deal deadlines, and draft client follow-ups. |
 | Codex CLI 0.174.0 | December 4, 2026 | Start or resume Codex Cloud chats from the terminal and browse local and cloud tasks together. |
 | Composer predictions leave beta | December 4, 2026 | ChatGPT Pro and Enterprise users can insert and edit suggested follow-up messages. |
@@ -168,12 +174,18 @@ Last updated: December 15, 2026
 
 | Date | Milestone |
 |---:|---|
+| December 18, 2026 | [GPT-Live-1.2 and Quip](https://openai.com/index/introducing-gpt-live-1-2/): GPT-Live adds real-time camera and screen input in ChatGPT on iOS and Android. Free and Go get audio-only Quip. |
+| December 18, 2026 | [GPT-Live-1.2 in the API](https://developers.openai.com/api/docs/models/gpt-live-1.2): The Live API adds video input over WebRTC and a setting for how soon the model speaks during a pause. |
+| December 17, 2026 | [ChatGPT dots on Apple Watch](https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch): Adults with an active dot on Plus, Pro, or Business can message and call it from a watch running watchOS 26 or later, subject to account and workspace settings. |
+| December 17, 2026 | [Codex CLI 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0): Adds a focused conversation view, Vim-style transcript navigation, and pinned cloud tasks. |
+| December 15, 2026 | [Dot email rolls out to ChatGPT Plus](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email): Plus users with access can give their dot an email address and send it tasks, threads, and attachments. |
+| December 15, 2026 | [Self-serve API fine-tuning shuts down](https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning): New jobs and job history are gone. Existing fine-tuned models can still run inference until their base models shut down. |
 | December 14, 2026 | [Skydive for Mac](https://openai.com/index/meet-skydive/): Voice and text commands let ChatGPT click, type, and navigate Mac apps. |
 | December 14, 2026 | [Chat and Work merge in ChatGPT](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt): One conversation can now cover quick questions, file editing, and tasks on the web. |
 | December 11, 2026 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): Flagship model for complex coding, visual design, and professional work in ChatGPT Work, Codex, and the API. |
 | December 11, 2026 | [Persistent mode for GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/persistent-reasoning): Codex adds Persistent mode, and the Responses API beta gives Astra up to 24 hours per turn. |
 | December 11, 2026 | [Audio and video analysis with GPT-6.3 Astra](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Astra can inspect uploaded recordings in Work and Codex, with new audio and video capabilities in the API. |
-| December 11, 2026 | [Advanced and Standard Voice retire in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): GPT-Live becomes the default for ChatGPT Voice. Mobile live video and screen sharing continue to use Advanced Voice. |
+| December 11, 2026 | [Advanced and Standard Voice retire in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): GPT-Live becomes the default for ChatGPT Voice. Advanced Voice still handled mobile video and screen sharing at the time. |
 | December 11, 2026 | [Codex CLI 0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3): The bundled catalog defaults to GPT-6.3 Astra, with access through Amazon Bedrock and Google Vertex AI. |
 | December 11, 2026 | [New healthcare model configurations in the Responses API](https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api): Adds healthcare configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna. |
 | December 11, 2026 | [Text watermarking controls in the Admin API](https://developers.openai.com/api/docs/changelog): Organizations with watermarking access can set which models use it and override the default by project. |
@@ -182,7 +194,7 @@ Last updated: December 15, 2026
 | December 9, 2026 | [Lab results and appointment search in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): U.S. rollout adds Labcorp and Quest Diagnostics connections in Health and appointment search via partner services. |
 | December 9, 2026 | [Codex CLI 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0): Scripts can start or resume cloud tasks and stream results as JSON. |
 | December 9, 2026 | [ChatGPT adds earlier safety interventions](https://openai.com/index/violence-interventions-in-chatgpt/): New safeguards can warn users, end a conversation, or temporarily pause account access when risk escalates. |
-| December 8, 2026 | [ChatGPT dots get their own email addresses](https://x.com/ChatGPT/status/2130424188087533570): Pro and Business rollout begins globally. Enterprise admins can enable the preview, and Plus access is planned. |
+| December 8, 2026 | [ChatGPT dots get their own email addresses](https://x.com/ChatGPT/status/2130424188087533570): Pro and Business rollout begins globally. Enterprise admins can enable the preview. |
 | December 8, 2026 | [Real Estate Agent plugin in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): The plugin helps agents prepare listings, compare properties, track deal deadlines, and draft client follow-ups. |
 | December 6, 2026 | [OpenAI Java SDK 5.0](https://github.com/openai/openai-java/releases/tag/v5.0.0): The major release adds a standalone Responses API package, updates runtime dependencies, and removes retired APIs. |
 | December 4, 2026 | [Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0): Start or resume Codex Cloud chats from the terminal and browse local and cloud tasks together. |
@@ -348,6 +360,16 @@ Last updated: December 15, 2026
 
 ## Latest ChatGPT, API, and OpenAI Updates
 
+### GPT-Live-1.2 Brings Live Video to ChatGPT Voice and the API
+
+GPT-Live-1.2 processes live video while it listens and speaks. You can show ChatGPT a page to translate or ask for feedback as you work. It can miss quick movements or misread small text. The release adds 15 ChatGPT voices and 10 API voices. [OpenAI announcement](https://openai.com/index/introducing-gpt-live-1-2/)
+
+The full model is rolling out as the default for Plus, Pro, Business, and Enterprise in ChatGPT and also powers voice in Codex and calls with dots. Camera and screen sharing are available in the ChatGPT apps for iOS and Android on those plans. Enterprise access depends on workspace settings. Workspaces with UAE inference residency remain on audio-only Live 1.1 at launch. Free and Go use the audio-only GPT-Live-1.2 Quip. [ChatGPT Voice guide](https://help.openai.com/en/articles/20001274-chatgpt-voice)
+
+Developers can use `gpt-live-1.2` through `v1/live/sessions` and send live video over WebRTC. `speech_eagerness` lets them adjust when the model starts replying. Active sessions cost $0.05 per minute for audio or $0.07 per minute while sharing video. WebRTC standby costs $0.02 per minute. Backend model and tool usage costs extra. Quip is exclusive to ChatGPT. [API model documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+
+OpenAI added safeguards for live video and expanded audio safety tests, including separate evaluations for teens. OpenAI rated the full voice model on its own as High for biological and chemical capabilities under its Preparedness Framework. Quip fell below that threshold. [System card](https://deploymentsafety.openai.com/gpt-live-1-2)
+
 ### Skydive for Mac
 
 Skydive began rolling out on December 14, 2026, in the ChatGPT app for macOS. Pro users outside the European Economic Area, Switzerland, and the UK can use it. Business users with Premium seats have access worldwide. [Announcement](https://openai.com/index/meet-skydive/)
@@ -382,7 +404,7 @@ The Responses API accepts audio directly and offers a video tool that can revisi
 
 ### Advanced and Standard Voice retire in ChatGPT
 
-ChatGPT retired the standalone Advanced and Standard Voice modes on December 11, 2026, and made GPT-Live the default for voice conversations. Live camera and screen sharing on iOS and Android continue to use Advanced Voice for subscribers with access to those features. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+ChatGPT retired the standalone Advanced and Standard Voice modes on December 11, 2026, and made GPT-Live the default for voice conversations. Advanced Voice continued to handle camera and screen sharing until GPT-Live-1.2 took over on December 18. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
 
 ### Codex CLI 0.177.3
 
@@ -410,7 +432,7 @@ OpenAI and Moonshot described new ChatGPT safeguards on December 9, 2026. Depend
 
 ### ChatGPT dots get their own email addresses
 
-On December 8, 2026, OpenAI began rolling out dedicated dot email addresses globally to ChatGPT Pro and Business. Enterprise admins can turn on email during the preview. Plus access is coming soon.
+On December 8, 2026, OpenAI began rolling out dedicated dot email addresses globally to ChatGPT Pro and Business. Enterprise admins can turn on email during the preview. The Plus rollout followed on December 15.
 
 Ask your dot to set up an address or open its profile on web or desktop. Send a task, forward a thread or attachment, or CC the dot. It takes instructions from the address on your ChatGPT account and can reply to the people you include. Setup requires no inbox connection. [ChatGPT announcement](https://x.com/ChatGPT/status/2130424188087533570) | [Dot email setup](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email)
 
@@ -628,7 +650,7 @@ GPT-6 Luna inference residency became generally available in India, Japan, and A
 
 ### Advanced and Standard Voice retirement announced
 
-OpenAI scheduled both ChatGPT voice modes for retirement on December 11, 2026. Advanced Voice will continue to power live video and screen sharing until GPT-Live supports both features. [Announcement](https://openai.com/products/release-notes/)
+OpenAI scheduled both ChatGPT voice modes for retirement on December 11, 2026. Advanced Voice continued to handle mobile video and screen sharing until December 18. [Announcement](https://openai.com/products/release-notes/)
 
 ### Businesses in ChatGPT
 
@@ -940,13 +962,15 @@ On Plus, Pro, and Business, ChatGPT and Codex share one allowance. Instant text 
 
 ## Latest OpenAI Models
 
+GPT-Live-1.2 launched on December 18, 2026. The voice model can follow a live camera feed or shared phone screen while you speak with it. GPT-Live-1.2 Quip is the audio-only default in ChatGPT for Free and Go.
+
 GPT-6.3 Astra began rolling out on December 11, 2026, in ChatGPT Work and Codex, and launched in the OpenAI API. The flagship model improves coding and visual design, analyzes uploaded audio and video, and adds Persistent mode for long tasks in Codex and the Responses API. Standard API token prices match GPT-6.2 Astra.
 
 On December 14, 2026, ChatGPT began combining Chat and Work in one conversation. The new model slider offers GPT-6.2 Sol and GPT-6.3 Astra. On the Mac, Skydive also began rolling out for voice and text control of desktop apps.
 
 On November 23, 2026, OpenAI began rolling out a version of GPT-6.2 Sol tuned for everyday conversation in the standard Chat tab. The global rollout covers Plus, Pro, Business, and Enterprise, with Enterprise access subject to workspace settings. The chat-latest API alias moved to the new Chat snapshot on November 24, 2026.
 
-GPT-Live-1.1 began rolling out in ChatGPT Voice on October 15, 2026, alongside the smaller Quip variant. The full model arrived in the Live API on November 19. OpenAI added optional WebRTC standby for both GPT-Live generations that day.
+GPT-Live-1.1 began rolling out in ChatGPT Voice on October 15, 2026, alongside the smaller Quip variant. The full model arrived in the Live API on November 19. OpenAI added optional WebRTC standby for GPT-Live-1 and GPT-Live-1.1 that day.
 
 OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17, 2026, in ChatGPT Work, Codex, and the API. Astra is the flagship for demanding coding and professional projects. Sol is the lower-cost model for everyday work and multistep tasks.
 
