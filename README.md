@@ -6,7 +6,7 @@ This repository is built as a clean reference for ChatGPT and GPT release histor
 
 > [Claude Timeline](https://github.com/jqueryscript/anthropic-claude-timeline)
 
-Last updated: December 18, 2026
+Last updated: December 24, 2026
 
 ## What This Timeline Covers
 
@@ -24,9 +24,23 @@ Last updated: December 18, 2026
 
 | Model or Product | Release Date | Key Highlight |
 |---|---:|---|
+| Sound generation in ChatGPT and Codex | December 24, 2026 | Paid plans from Go up can generate and layer stereo sound effects, ambience, instrumental music, and scripted speech from text on web and desktop. |
+| GPT-5.6 Sol and Terra retire from ChatGPT and Codex | December 23, 2026 | Sol retires from Chat and both models retire from Work for affected paid users. Codex switches affected threads when a replacement is available. API access is unaffected. |
+| Codex CLI 0.180.0 | December 23, 2026 | Adds command-line controls for reasoning effort and web search, progress for long-running MCP tasks, and split-view links to local files and media. |
+| GPT-Ada animation preview | December 23, 2026 | OpenAI shows how artists use GPT-Ada with professional 3D tools to create editable characters, sets, and camera movements. |
+| ChatGPT for Financial Services | December 22, 2026 | GPT-6.3 Astra, a new financial search index, company screening, and expanded data help financial teams research companies and analyze filings. |
+| ChatGPT dots transcribe meetings | December 22, 2026 | The macOS app begins rolling out meeting transcription, notes, and action items for Business and Enterprise. Enterprise admins must enable it. |
+| Safety cases for OpenAI research | December 22, 2026 | OpenAI says research jobs involving inference now require an approved safety case and publishes a redacted example for a frontier training run. |
+| GPT-6.2 Cyber | December 21, 2026 | Specialized cybersecurity model for security research and patch validation, available to select Daybreak Red customers. |
+| GPT-Ada and OpenAI Voyager | December 21, 2026 | Voyager gives selected companies and research organizations early access to emerging AI capabilities. GPT-Ada is its first model and is available by invitation. |
+| GPT-Ada in physics research | December 21, 2026 | Two preprints describe how physicists used GPT-Ada to simplify a model of cosmic expansion and improve a method for simulating particles. |
 | GPT-Live-1.2 and Quip | December 18, 2026 | GPT-Live adds real-time camera and screen input in ChatGPT on iOS and Android. Free and Go get audio-only Quip. |
 | GPT-Live-1.2 in the API | December 18, 2026 | The Live API adds video input over WebRTC and a setting for how soon the model speaks during a pause. |
+| ChatGPT for Marketing | December 18, 2026 | The Marketing plugin uses connected research and brand materials to help teams plan campaigns, create assets, and review results. Access varies by plan, region, and workspace settings. |
+| Skydive for Windows | December 18, 2026 | ChatGPT extends desktop app control by voice or text to Windows. |
+| Intel Mac support end announced | December 18, 2026 | Official support for the ChatGPT desktop app, Codex CLI, and Codex IDE extension on Intel Macs ends January 15, 2027. Existing installations will continue to run. |
 | ChatGPT dots on Apple Watch | December 17, 2026 | Adults with an active dot on Plus, Pro, or Business can message and call it from a watch running watchOS 26 or later, subject to account and workspace settings. |
+| iPhone plugins for ChatGPT | December 17, 2026 | Plus and Pro users on iPhone can connect Reminders, Contacts, Home, and Alarms to ChatGPT. |
 | Codex CLI 0.179.0 | December 17, 2026 | Adds a focused conversation view, Vim-style transcript navigation, and pinned cloud tasks. |
 | Dot email rolls out to ChatGPT Plus | December 15, 2026 | Plus users with access can give their dot an email address and send it tasks, threads, and attachments. |
 | Self-serve API fine-tuning shuts down | December 15, 2026 | New jobs and job history are gone. Existing fine-tuned models can still run inference until their base models shut down. |
@@ -46,7 +60,7 @@ Last updated: December 18, 2026
 | Composer predictions leave beta | December 4, 2026 | ChatGPT Pro and Enterprise users can insert and edit suggested follow-up messages. |
 | Tax Checkup in ChatGPT | December 3, 2026 | The tool helps qualifying U.S. Free, Go, Plus, and Pro users organize tax information and estimate what they may owe or get back. |
 | Direct plugin editing in ChatGPT | December 3, 2026 | Users with edit permission can revise plugin instructions and reference files, rename plugins, and manage skills. |
-| GPT-5.6 Sol and Terra leave the Codex model picker | December 2, 2026 | Most users can no longer select the two models in new Codex threads. Existing threads begin switching on December 23. |
+| GPT-5.6 Sol and Terra leave the Codex model picker | December 2, 2026 | Most users can no longer select the two models in new Codex threads. Affected threads began switching on December 23. |
 | OpenAI and Salesforce expand ChatGPT workflows | December 2, 2026 | The expanded Salesforce plugin brings sales, marketing, and revenue workflows to ChatGPT and dots. |
 | ChatGPT dots expand to Plus and more regions | December 2, 2026 | Dots begin rolling out to Plus users aged 18 or older. Pro access expands to the EEA, UK, and Switzerland. |
 | Codex CLI 0.173.0 | December 2, 2026 | Adds blocking pre-tool hooks, administrator controls for daemon updates, and more flexible terminal status lines. |
@@ -174,9 +188,23 @@ Last updated: December 18, 2026
 
 | Date | Milestone |
 |---:|---|
+| December 24, 2026 | [Sound generation in ChatGPT and Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex): Paid plans from Go up can generate and layer stereo sound effects, ambience, instrumental music, and scripted speech from text on web and desktop. |
+| December 23, 2026 | [GPT-5.6 Sol and Terra retire from ChatGPT and Codex](https://help.openai.com/en/articles/9624314-model-release-notes): Sol retires from Chat and both models retire from Work for affected paid users. Codex switches affected threads when a replacement is available. API access is unaffected. |
+| December 23, 2026 | [Codex CLI 0.180.0](https://learn.chatgpt.com/docs/changelog?site_locale=en#codex-cli-0-180-0): Adds command-line controls for reasoning effort and web search, progress for long-running MCP tasks, and split-view links to local files and media. |
+| December 23, 2026 | [GPT-Ada animation preview](https://openai.com/index/animating-worlds/): OpenAI shows how artists use GPT-Ada with professional 3D tools to create editable characters, sets, and camera movements. |
+| December 22, 2026 | [ChatGPT for Financial Services](https://openai.com/index/chatgpt-financial-services-updates/): GPT-6.3 Astra, a new financial search index, company screening, and expanded data help financial teams research companies and analyze filings. |
+| December 22, 2026 | [ChatGPT dots transcribe meetings](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): The macOS app begins rolling out meeting transcription, notes, and action items for Business and Enterprise. Enterprise admins must enable it. |
+| December 22, 2026 | [Safety cases for OpenAI research](https://openai.com/index/openai-safety-cases-update/): OpenAI says research jobs involving inference now require an approved safety case and publishes a redacted example for a frontier training run. |
+| December 21, 2026 | [GPT-6.2 Cyber](https://openai.com/index/introducing-gpt-6-2-cyber/): Specialized cybersecurity model for security research and patch validation, available to select Daybreak Red customers. |
+| December 21, 2026 | [GPT-Ada and OpenAI Voyager](https://openai.com/index/voyager/): Voyager gives selected companies and research organizations early access to emerging AI capabilities. GPT-Ada is its first model and is available by invitation. |
+| December 21, 2026 | [GPT-Ada in physics research](https://openai.com/index/gpt-ada-physics/): Two preprints describe how physicists used GPT-Ada to simplify a model of cosmic expansion and improve a method for simulating particles. |
 | December 18, 2026 | [GPT-Live-1.2 and Quip](https://openai.com/index/introducing-gpt-live-1-2/): GPT-Live adds real-time camera and screen input in ChatGPT on iOS and Android. Free and Go get audio-only Quip. |
 | December 18, 2026 | [GPT-Live-1.2 in the API](https://developers.openai.com/api/docs/models/gpt-live-1.2): The Live API adds video input over WebRTC and a setting for how soon the model speaks during a pause. |
+| December 18, 2026 | [ChatGPT for Marketing](https://openai.com/index/market-beyond-your-means/): The Marketing plugin uses connected research and brand materials to help teams plan campaigns, create assets, and review results. Access varies by plan, region, and workspace settings. |
+| December 18, 2026 | [Skydive for Windows](https://openai.com/index/meet-skydive/): ChatGPT extends desktop app control by voice or text to Windows. |
+| December 18, 2026 | [Intel Mac support end announced](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Official support for the ChatGPT desktop app, Codex CLI, and Codex IDE extension on Intel Macs ends January 15, 2027. Existing installations will continue to run. |
 | December 17, 2026 | [ChatGPT dots on Apple Watch](https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch): Adults with an active dot on Plus, Pro, or Business can message and call it from a watch running watchOS 26 or later, subject to account and workspace settings. |
+| December 17, 2026 | [iPhone plugins for ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes): Plus and Pro users on iPhone can connect Reminders, Contacts, Home, and Alarms to ChatGPT. |
 | December 17, 2026 | [Codex CLI 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0): Adds a focused conversation view, Vim-style transcript navigation, and pinned cloud tasks. |
 | December 15, 2026 | [Dot email rolls out to ChatGPT Plus](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email): Plus users with access can give their dot an email address and send it tasks, threads, and attachments. |
 | December 15, 2026 | [Self-serve API fine-tuning shuts down](https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning): New jobs and job history are gone. Existing fine-tuned models can still run inference until their base models shut down. |
@@ -205,7 +233,7 @@ Last updated: December 18, 2026
 | December 3, 2026 | [OpenAI API health alerts](https://developers.openai.com/api/docs/guides/health-alerts): API users can configure notifications for metric thresholds or specific events. |
 | December 3, 2026 | [Periodic sign-in controls](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes): Global admins can set how often members on verified domains sign in across ChatGPT, the API Platform, Ads, and Admin Console. |
 | December 3, 2026 | [OpenAI describes how it measures model alignment](https://openai.com/index/how-we-measure-alignment/): OpenAI outlines how it combines static evaluations, monitoring during training and deployment, and adversarial audits. |
-| December 2, 2026 | [GPT-5.6 Sol and Terra leave the Codex model picker](https://learn.chatgpt.com/docs/changelog#retiring-gpt-5-6-sol-and-terra-in-codex): Most users can no longer select the two models in new Codex threads. Existing threads begin switching on December 23. |
+| December 2, 2026 | [GPT-5.6 Sol and Terra leave the Codex model picker](https://learn.chatgpt.com/docs/changelog#retiring-gpt-5-6-sol-and-terra-in-codex): Most users can no longer select the two models in new Codex threads. Affected threads began switching on December 23. |
 | December 2, 2026 | [OpenAI and Salesforce expand ChatGPT workflows](https://openai.com/index/expanding-our-salesforce-partnership/): The expanded Salesforce plugin brings sales, marketing, and revenue workflows to ChatGPT and dots. |
 | December 2, 2026 | [OpenAI Go SDK 4.0](https://github.com/openai/openai-go/releases/tag/v4.0.0): The major release adds base64 embeddings, updates request handling and webhook verification, and removes retired APIs. |
 | December 2, 2026 | [ChatGPT dots expand to Plus and more regions](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/): Dots begin rolling out to Plus users aged 18 or older. Pro access expands to the EEA, UK, and Switzerland. |
@@ -360,6 +388,42 @@ Last updated: December 18, 2026
 
 ## Latest ChatGPT, API, and OpenAI Updates
 
+### Sound generation in ChatGPT and Codex
+
+OpenAI published the Sound system card on December 23, 2026, and announced upgraded sound generation in ChatGPT and Codex on December 24 (UTC). It can layer stereo sound effects, ambience, instrumental music, and synthetic speech from text prompts that describe what to play and when.
+
+Paid ChatGPT plans from Go up include sound generation on web and desktop. In ChatGPT, use Work with higher reasoning enabled. Sound also works in Codex and has no public API. The model creates new audio from text prompts. Audio uploads, voice cloning, and singing are unavailable. [Sound system card](https://deploymentsafety.openai.com/sound) [Sound generation guide](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex)
+
+### GPT-5.6 Sol and Terra retire from ChatGPT and Codex
+
+On December 23, 2026, GPT-5.6 Sol retired from Chat and both Sol and Terra retired from Work for affected paid users. For users signed in with ChatGPT who have access to a replacement model, Codex switches the thread when they send their next message.
+
+Luna remains available in Work and Codex. Daybreak Blue users and workspaces retain their existing Sol and Terra access, and workspaces with UAE inference residency retain Terra. The OpenAI API is unaffected. [Model release notes](https://help.openai.com/en/articles/9624314-model-release-notes)
+
+### ChatGPT for Financial Services adds GPT-6.3 Astra
+
+The December 22, 2026 update adds GPT-6.3 Astra and a new search index that can surface details buried in filings and footnotes. Company Screeners can narrow a list of companies by investment criteria, and the update extends workflows across ChatGPT and Microsoft Office.
+
+ChatGPT for Financial Services is available to financial institutions. Existing Enterprise customers can request access through their OpenAI account team. [Financial Services announcement](https://openai.com/index/chatgpt-financial-services-updates/)
+
+### ChatGPT dots transcribe meetings
+
+On December 22, 2026, OpenAI began rolling out meeting transcription in ChatGPT for macOS to Business and Enterprise users worldwide. With everyone’s permission, a dot can transcribe computer audio without joining the call, answer private questions during the meeting, and save notes and action items in ChatGPT Space. Enterprise admins must enable the feature. [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+### GPT-6.2 Cyber and expanded Daybreak access
+
+OpenAI introduced GPT-6.2 Cyber on December 21, 2026, for select Daybreak Red customers, including through Amazon Bedrock. Daybreak Red also added GPT-6.3 Astra for cybersecurity work, and Daybreak Blue expanded access to GPT-6 Astra and GPT-6.1 Sol. [Daybreak announcement](https://openai.com/index/introducing-gpt-6-2-cyber/)
+
+### OpenAI Voyager Introduces GPT-Ada to Research and Industry Partners
+
+OpenAI introduced GPT-Ada on December 21, 2026, as the first model in Voyager. The program gives selected companies and research organizations early access to emerging AI capabilities. [Voyager announcement](https://openai.com/index/voyager/)
+
+Two physics teams described their work with GPT-Ada in preprints. One developed a simpler model of accelerated cosmic expansion in M-theory. The other improved a method for simulating fundamental particles over time by suppressing unwanted particles. [Physics research](https://openai.com/index/gpt-ada-physics/)
+
+GPT-Ada is available in a limited, invitation-only preview through Voyager, with access provided by OpenAI and cloud partners to selected organizations. The system card lists text, image, and audio inputs and text output. OpenAI has announced no public ChatGPT or API access or pricing. [GPT-Ada system card](https://deploymentsafety.openai.com/gpt-ada)
+
+At launch, OpenAI published [two game development demos](https://openai.com/index/next-generation-game-development/) that used GPT-Ada to build editable 3D worlds. On December 23, OpenAI showed how artists used GPT-Ada to build editable 3D animated scenes. Artists could revise characters, environments, lighting, and camera movement separately. [Animating worlds](https://openai.com/index/animating-worlds/)
+
 ### GPT-Live-1.2 Brings Live Video to ChatGPT Voice and the API
 
 GPT-Live-1.2 processes live video while it listens and speaks. You can show ChatGPT a page to translate or ask for feedback as you work. It can miss quick movements or misread small text. The release adds 15 ChatGPT voices and 10 API voices. [OpenAI announcement](https://openai.com/index/introducing-gpt-live-1-2/)
@@ -370,9 +434,13 @@ Developers can use `gpt-live-1.2` through `v1/live/sessions` and send live video
 
 OpenAI added safeguards for live video and expanded audio safety tests, including separate evaluations for teens. OpenAI rated the full voice model on its own as High for biological and chemical capabilities under its Preparedness Framework. Quip fell below that threshold. [System card](https://deploymentsafety.openai.com/gpt-live-1-2)
 
-### Skydive for Mac
+### ChatGPT for Marketing Adds a Campaign Plugin
 
-Skydive began rolling out on December 14, 2026, in the ChatGPT app for macOS. Pro users outside the European Economic Area, Switzerland, and the UK can use it. Business users with Premium seats have access worldwide. [Announcement](https://openai.com/index/meet-skydive/)
+Teams can connect tools and save brand guidelines, templates, and examples of past campaigns in a marketing Space. The plugin can use those materials to draft campaign briefs, emails, and ads. Access depends on the plan, region, and workspace settings. [Marketing announcement](https://openai.com/index/market-beyond-your-means/)
+
+### Skydive for Mac and Windows
+
+Skydive began rolling out on December 14, 2026, in the ChatGPT app for macOS and reached Windows on December 18. Pro users outside the European Economic Area, Switzerland, and the UK can use it. Business users with Premium seats have access worldwide. [Announcement](https://openai.com/index/meet-skydive/)
 
 Select Skydive in the sidebar and grant screen access and control permissions. You can ask it to point out a setting or change it for you. Move the mouse to take over. Skydive pauses for review before certain actions, such as sending a message.
 
@@ -460,7 +528,7 @@ On December 3, 2026, ChatGPT added a visual editor for plugins. Users with edit 
 
 ### GPT-5.6 Sol and Terra leave the Codex model picker
 
-On December 2, 2026, Codex removed GPT-5.6 Sol and Terra from the model picker for most users. Existing threads can continue on those models until December 23. Starting that day, the next message in an affected thread switches GPT-5.6 Sol to GPT-6.2 Sol or GPT-5.6 Terra to GPT-6.1 Terra. [Release notes](https://learn.chatgpt.com/docs/changelog#retiring-gpt-5-6-sol-and-terra-in-codex)
+On December 2, 2026, Codex removed GPT-5.6 Sol and Terra from the model picker for most users. On December 23, existing threads in affected accounts began switching to GPT-6.2 Sol or GPT-6.1 Terra on the next message when a replacement was available. [Release notes](https://learn.chatgpt.com/docs/changelog#retiring-gpt-5-6-sol-and-terra-in-codex)
 
 ### OpenAI and Salesforce expand ChatGPT workflows
 
@@ -962,6 +1030,8 @@ On Plus, Pro, and Business, ChatGPT and Codex share one allowance. Instant text 
 
 ## Latest OpenAI Models
 
+OpenAI introduced GPT-Ada on December 21, 2026, as the first model in Voyager. The program gives selected companies and research organizations early access to emerging AI capabilities.
+
 GPT-Live-1.2 launched on December 18, 2026. The voice model can follow a live camera feed or shared phone screen while you speak with it. GPT-Live-1.2 Quip is the audio-only default in ChatGPT for Free and Go.
 
 GPT-6.3 Astra began rolling out on December 11, 2026, in ChatGPT Work and Codex, and launched in the OpenAI API. The flagship model improves coding and visual design, analyzes uploaded audio and video, and adds Persistent mode for long tasks in Codex and the Responses API. Standard API token prices match GPT-6.2 Astra.
@@ -996,7 +1066,7 @@ OpenAI divided the expanded Daybreak program into two access tiers. Daybreak Blu
 
 OpenAI reported that GPT-5.6-Cyber completed 95.0% of requests in its internal Advanced Cybersecurity Completion Rate evaluation, compared with 57.3% for GPT-5.5-Cyber. OpenAI assessed GPT-5.6-Cyber as High for cybersecurity capability but below its Critical threshold. Access requires approval and includes identity verification, account security, monitoring, approved-use restrictions, and legal attestations.
 
-OpenAI introduced GPT-5.6 Sol in limited preview on June 27, 2026. The GPT-5.6 series also includes Terra for balanced everyday work and Luna for fast, lower-cost workloads. OpenAI is targeting December 23, 2026, to retire Sol in Chat and Sol and Terra in Work and Codex. Luna will remain in Work and Codex.
+OpenAI introduced GPT-5.6 Sol in limited preview on June 27, 2026. The GPT-5.6 series also includes Terra for balanced everyday work and Luna for fast, lower-cost workloads. OpenAI retired Sol in Chat and Sol and Terra in Work on December 23, 2026, for affected paid users. Codex began switching affected threads to replacement models that day. Luna remains in Work and Codex.
 
 GPT-5.6 adds max reasoning effort for Sol and an ultra mode that can use subagents for complex work. OpenAI cites improved agentic capabilities in coding, biology, and cybersecurity, including Terminal-Bench 2.1, GeneBench v1, ExploitBench, and ExploitGym results. OpenAI says Sol did not cross the Cyber Critical threshold in the reported tests and that it used more than 700,000 A100-equivalent GPU hours for automated red teaming.
 
