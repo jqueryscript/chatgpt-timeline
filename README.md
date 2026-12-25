@@ -2,187 +2,81 @@
 
 A public timeline of major OpenAI GPT model releases, ChatGPT product updates, and related OpenAI milestones.
 
-This repository is built as a clean reference for ChatGPT and GPT release history. It covers GPT-1, GPT-2, GPT-3, ChatGPT, GPT-4, GPT-4o, OpenAI reasoning models, GPT-5, Codex, Sora, ChatGPT Images, GPT-5.5, GPT-5.6, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna, GPT-6.1 Sol, GPT-6.2, GPT-6.3 Astra, dots, Space, Computer History, ChatGPT for Teens, Agents API, GPT-Live-1, and GPT-5.6-Cyber.
+[Model Release Dates](#model-release-dates) · [Specialized Models](#specialized-models) · [Full Timeline](#full-timeline)
+
+Dates mark the first release or research publication of each listed model. Limited previews count as releases. The full timeline also covers ChatGPT features, subscriptions, API updates, and model retirements.
 
 > [Claude Timeline](https://github.com/jqueryscript/anthropic-claude-timeline)
 
 Last updated: December 24, 2026
 
-## What This Timeline Covers
+## Model Release Dates
 
-- GPT model release dates
-- ChatGPT product milestones
-- OpenAI reasoning model releases
-- Codex and coding-agent updates
-- Sora and video generation releases
-- ChatGPT Images and image generation updates
-- ChatGPT memory and personalization updates
-- OpenAI Daybreak and cybersecurity model releases
-- Major OpenAI API and developer platform milestones
+| Model | Release Date | Key Change |
+|---|---|---|
+| GPT-6.3 Astra | December 11, 2026 | Added audio and video analysis alongside improvements to coding and visual design. |
+| GPT-6.2 Astra | November 17, 2026 | Handled complex coding and professional tasks. |
+| GPT-6.2 Sol | November 17, 2026 | Handled everyday tasks in ChatGPT Work, Codex, and the API. |
+| GPT-6.1 Terra | October 26, 2026 | Combined visual reasoning, computer use, and writing. |
+| GPT-6.1 Sol | September 29, 2026 | Improved coding, computer use, and factual accuracy over GPT-6 Sol. |
+| GPT-6 Sol | September 22, 2026 | Offered a faster option for coding and professional work. |
+| GPT-6 Luna | September 22, 2026 | Reduced costs for high-volume tasks. |
+| GPT-6 Astra | September 3, 2026 | Debuted in a limited rollout for software engineering, browsing, and computer use. |
+| GPT-5.6 Sol | June 27, 2026 | Flagship model in the limited preview. |
+| GPT-5.6 Terra | June 27, 2026 | Balanced performance and cost for everyday work in the preview. |
+| GPT-5.6 Luna | June 27, 2026 | Fast, low-cost option in the preview. |
+| GPT-5.5 | April 23, 2026 | Handled long coding and research tasks across apps, documents, and spreadsheets. |
+| GPT-5.5 Pro | April 23, 2026 | Gave ChatGPT users a higher-precision option for complex work. |
+| GPT-5.4 mini | March 17, 2026 | Handled coding, computer use, and tasks delegated by other agents. |
+| GPT-5.4 nano | March 17, 2026 | Reduced costs for high-volume tasks such as classification and data extraction. |
+| GPT-5.4 | March 5, 2026 | Combined reasoning, coding, and tool use for professional tasks. |
+| GPT-5.2 | December 11, 2025 | Improved long-running tasks, spreadsheet analysis, and document creation. |
+| GPT-5.1 Pro | November 19, 2025 | Gave Pro subscribers a reasoning model for difficult tasks. |
+| GPT-5.1 Instant | November 12, 2025 | Adapted reasoning time to the complexity of everyday questions. |
+| GPT-5.1 Thinking | November 12, 2025 | Spent more time on complex problems and answered simple ones faster. |
+| GPT-5 | August 7, 2025 | Combined quick answers and deeper reasoning in ChatGPT. |
+| OpenAI o3 | April 16, 2025 | Used ChatGPT tools to solve multi-step reasoning problems. |
+| OpenAI o4-mini | April 16, 2025 | Offered a smaller reasoning model for math, coding, and visual tasks. |
+| GPT-4.1 | April 14, 2025 | Improved coding, instruction following, and long-context work in the API. |
+| GPT-4.1 mini | April 14, 2025 | Reduced latency and cost for long-context tasks. |
+| GPT-4.1 nano | April 14, 2025 | Offered the fastest option in the series for classification and autocomplete. |
+| GPT-4.5 | February 27, 2025 | Research preview focused on conversation and writing. |
+| OpenAI o3-mini | January 31, 2025 | Reduced the cost of reasoning through math, science, and coding problems. |
+| OpenAI o1 | December 5, 2024 | Added image reasoning to the full release of o1 in ChatGPT. |
+| OpenAI o1-preview | September 12, 2024 | Introduced reasoning before answering complex questions. |
+| OpenAI o1-mini | September 12, 2024 | Offered a smaller reasoning model for coding and math. |
+| GPT-4o mini | July 18, 2024 | Lowered the cost of processing text and images. |
+| GPT-4o | May 13, 2024 | Combined text, vision, and audio in one model. |
+| GPT-4 Turbo | November 6, 2023 | Expanded the context window to 128,000 tokens in the API preview. |
+| GPT-4 | March 14, 2023 | Added image input alongside text. |
+| GPT-3 | May 28, 2020 | The research paper demonstrated few-shot learning with 175 billion parameters. |
+| GPT-2 | February 14, 2019 | OpenAI began a staged release of the model for text generation. |
+| GPT-1 | June 11, 2018 | The original paper paired generative pretraining with fine-tuning for language tasks. |
 
-## Quick Release Table: Newest First
+## Specialized Models
 
-| Model or Product | Release Date | Key Highlight |
-|---|---:|---|
-| Sound generation in ChatGPT and Codex | December 24, 2026 | Paid plans from Go up can generate and layer stereo sound effects, ambience, instrumental music, and scripted speech from text on web and desktop. |
-| GPT-5.6 Sol and Terra retire from ChatGPT and Codex | December 23, 2026 | Sol retires from Chat and both models retire from Work for affected paid users. Codex switches affected threads when a replacement is available. API access is unaffected. |
-| Codex CLI 0.180.0 | December 23, 2026 | Adds command-line controls for reasoning effort and web search, progress for long-running MCP tasks, and split-view links to local files and media. |
-| GPT-Ada animation preview | December 23, 2026 | OpenAI shows how artists use GPT-Ada with professional 3D tools to create editable characters, sets, and camera movements. |
-| ChatGPT for Financial Services | December 22, 2026 | GPT-6.3 Astra, a new financial search index, company screening, and expanded data help financial teams research companies and analyze filings. |
-| ChatGPT dots transcribe meetings | December 22, 2026 | The macOS app begins rolling out meeting transcription, notes, and action items for Business and Enterprise. Enterprise admins must enable it. |
-| Safety cases for OpenAI research | December 22, 2026 | OpenAI says research jobs involving inference now require an approved safety case and publishes a redacted example for a frontier training run. |
-| GPT-6.2 Cyber | December 21, 2026 | Specialized cybersecurity model for security research and patch validation, available to select Daybreak Red customers. |
-| GPT-Ada and OpenAI Voyager | December 21, 2026 | Voyager gives selected companies and research organizations early access to emerging AI capabilities. GPT-Ada is its first model and is available by invitation. |
-| GPT-Ada in physics research | December 21, 2026 | Two preprints describe how physicists used GPT-Ada to simplify a model of cosmic expansion and improve a method for simulating particles. |
-| GPT-Live-1.2 and Quip | December 18, 2026 | GPT-Live adds real-time camera and screen input in ChatGPT on iOS and Android. Free and Go get audio-only Quip. |
-| GPT-Live-1.2 in the API | December 18, 2026 | The Live API adds video input over WebRTC and a setting for how soon the model speaks during a pause. |
-| ChatGPT for Marketing | December 18, 2026 | The Marketing plugin uses connected research and brand materials to help teams plan campaigns, create assets, and review results. Access varies by plan, region, and workspace settings. |
-| Skydive for Windows | December 18, 2026 | ChatGPT extends desktop app control by voice or text to Windows. |
-| Intel Mac support end announced | December 18, 2026 | Official support for the ChatGPT desktop app, Codex CLI, and Codex IDE extension on Intel Macs ends January 15, 2027. Existing installations will continue to run. |
-| ChatGPT dots on Apple Watch | December 17, 2026 | Adults with an active dot on Plus, Pro, or Business can message and call it from a watch running watchOS 26 or later, subject to account and workspace settings. |
-| iPhone plugins for ChatGPT | December 17, 2026 | Plus and Pro users on iPhone can connect Reminders, Contacts, Home, and Alarms to ChatGPT. |
-| Codex CLI 0.179.0 | December 17, 2026 | Adds a focused conversation view, Vim-style transcript navigation, and pinned cloud tasks. |
-| Dot email rolls out to ChatGPT Plus | December 15, 2026 | Plus users with access can give their dot an email address and send it tasks, threads, and attachments. |
-| Self-serve API fine-tuning shuts down | December 15, 2026 | New jobs and job history are gone. Existing fine-tuned models can still run inference until their base models shut down. |
-| Skydive for Mac | December 14, 2026 | Voice and text commands let ChatGPT click, type, and navigate Mac apps. |
-| Chat and Work merge in ChatGPT | December 14, 2026 | One conversation can now cover quick questions, file editing, and tasks on the web. |
-| GPT-6.3 Astra | December 11, 2026 | Flagship model for complex coding, visual design, and professional work in ChatGPT Work, Codex, and the API. |
-| Persistent mode for GPT-6.3 Astra | December 11, 2026 | Codex adds Persistent mode, and the Responses API beta gives Astra up to 24 hours per turn. |
-| Audio and video analysis with GPT-6.3 Astra | December 11, 2026 | Astra can inspect uploaded recordings in Work and Codex, with new audio and video capabilities in the API. |
-| Advanced and Standard Voice retire in ChatGPT | December 11, 2026 | GPT-Live becomes the default for ChatGPT Voice. Advanced Voice still handled mobile video and screen sharing at the time. |
-| Codex CLI 0.177.3 | December 11, 2026 | The bundled catalog defaults to GPT-6.3 Astra, with access through Amazon Bedrock and Google Vertex AI. |
-| Custom merchandise from ChatGPT Images | December 10, 2026 | A U.S. rollout adds ordering for products printed with newly generated ChatGPT images. |
-| Lab results and appointment search in ChatGPT | December 9, 2026 | U.S. rollout adds Labcorp and Quest Diagnostics connections in Health and appointment search via partner services. |
-| Codex CLI 0.175.0 | December 9, 2026 | Scripts can start or resume cloud tasks and stream results as JSON. |
-| ChatGPT dots get their own email addresses | December 8, 2026 | Pro and Business rollout begins globally. Enterprise admins can enable the preview. |
-| Real Estate Agent plugin in ChatGPT | December 8, 2026 | The plugin helps agents prepare listings, compare properties, track deal deadlines, and draft client follow-ups. |
-| Codex CLI 0.174.0 | December 4, 2026 | Start or resume Codex Cloud chats from the terminal and browse local and cloud tasks together. |
-| Composer predictions leave beta | December 4, 2026 | ChatGPT Pro and Enterprise users can insert and edit suggested follow-up messages. |
-| Tax Checkup in ChatGPT | December 3, 2026 | The tool helps qualifying U.S. Free, Go, Plus, and Pro users organize tax information and estimate what they may owe or get back. |
-| Direct plugin editing in ChatGPT | December 3, 2026 | Users with edit permission can revise plugin instructions and reference files, rename plugins, and manage skills. |
-| GPT-5.6 Sol and Terra leave the Codex model picker | December 2, 2026 | Most users can no longer select the two models in new Codex threads. Affected threads began switching on December 23. |
-| OpenAI and Salesforce expand ChatGPT workflows | December 2, 2026 | The expanded Salesforce plugin brings sales, marketing, and revenue workflows to ChatGPT and dots. |
-| ChatGPT dots expand to Plus and more regions | December 2, 2026 | Dots begin rolling out to Plus users aged 18 or older. Pro access expands to the EEA, UK, and Switzerland. |
-| Codex CLI 0.173.0 | December 2, 2026 | Adds blocking pre-tool hooks, administrator controls for daemon updates, and more flexible terminal status lines. |
-| OpenAI and AWS expand Daybreak access | December 1, 2026 | Qualifying AWS customers gain access to GPT-6 Cyber, GPT-6 Sol, and GPT-6 Luna through Daybreak on Amazon Bedrock. |
-| Movie showtimes in ChatGPT | December 1, 2026 | Gradual U.S. rollout for Free, Go, Plus, and signed-out users, with local showtimes and links to Fandango. |
-| Digital gift cards in ChatGPT | December 1, 2026 | U.S. users can buy digital gift cards from Settings as the feature rolls out on web and desktop. |
-| Browser and desktop access in Codex Cloud | November 30, 2026 | Codex can use a cloud browser or desktop to test apps. Users can start without a repository and inspect results through private previews or SSH when enabled. |
-| Live event search in ChatGPT | November 30, 2026 | Gradual U.S. rollout for concerts, sports, comedy, and theater, with links to external ticket providers. |
-| GPT-6.2 updates the chat-latest API snapshot | November 24, 2026 | The API alias moves to the snapshot behind the Chat model for Plus, Pro, Business, and Enterprise. |
-| Healthcare model configurations in the OpenAI API | November 24, 2026 | The Responses API adds four healthcare configurations with a dedicated index of medical sources for web search. |
-| Codex CLI 0.172.0 | November 24, 2026 | Adds links to saved conversations, tab completion for slash command arguments, and per-tool approval reviewers for connected apps. |
-| GPT-6.2 in the Chat tab | November 23, 2026 | A version of GPT-6.2 Sol begins rolling out globally to Plus, Pro, Business, and Enterprise in the standard Chat tab. |
-| Shirudo | November 23, 2026 | OpenAI and Cisco release an open-source Linux runtime that applies temporary eBPF protections to running services. |
-| ChatGPT academic research grants open | November 23, 2026 | Eligible researchers can apply for free Plus access for themselves and up to two collaborators for up to 12 months. |
-| GPT-5.6 Sol and Terra retirement plans | November 23, 2026 | OpenAI targeted December 23 for retirement of GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work and Codex. |
-| Codex CLI 0.171.0 | November 20, 2026 | The terminal workspace is on by default, and the model catalog adds GPT-6.2 Astra and Sol with Sol selected by default. |
-| ChatGPT Space rolls out to Plus | November 20, 2026 | ChatGPT Plus users aged 18 or older can create and share pages and presentations as access rolls out worldwide. |
-| GPT-Live-1.1 in the API | November 19, 2026 | Full-duplex multilingual voice in the Live API, at $0.05 per active minute and $0.02 per minute in WebRTC standby. |
-| ChatGPT mobile redesign | November 19, 2026 | The mobile app adds a dedicated dot tab and lets users pin features such as Codex, Projects, and Images. |
-| ChatGPT Health expands to Android and desktop | November 19, 2026 | Health adds Android Health Connect support and begins rolling out on desktop, in dots, and in sites. |
-| Live Dictation in ChatGPT | November 18, 2026 | Dictation transcribes speech as you talk, and OpenAI removed the 10-minute recording limit. |
-| Accounting plugin in ChatGPT | November 18, 2026 | The desktop plugin helps reconcile transactions, draft invoice entries, and prepare month-end reports. |
-| Dots enabled by default in eligible workspaces | November 18, 2026 | Eligible Enterprise, Edu, and Healthcare workspaces get personal dots by default after the admin preview, with an opt-out for admins. |
-| GPT-6.2 Astra and GPT-6.2 Sol | November 17, 2026 | Astra for complex coding and professional work, and Sol for everyday tasks in ChatGPT Work, Codex, and the API. |
-| ChatGPT for Sales | November 17, 2026 | A Sales plugin and more than 30 new or updated partner plugins for account research, call preparation, and follow-up. |
-| Astra for Law update | November 17, 2026 | A GPT-6.2 Astra configuration with an expanded legal search index. All Enterprise customers can request access. |
-| Discounted API background completion | November 17, 2026 | The Responses API public beta offers two-hour and eight-hour completion windows at reduced token rates. |
-| ChatGPT for Academic Researchers expansion | November 16, 2026 | OpenAI announced 50,000 new grants of free ChatGPT Plus access, each for a researcher and up to two collaborators. |
-| ChatGPT for Healthcare update | November 16, 2026 | OpenAI improved clinical search, added more than 20 healthcare plugins, and introduced computer-use workflows for healthcare teams. |
-| OpenAI CSAM Image Classifier | November 16, 2026 | Approved organizations can use a free API classifier to prioritize suspected child sexual abuse material for human review. |
-| ChatGPT Wallet | November 13, 2026 | U.S. ChatGPT Pro subscribers aged 18 or older can authorize purchases by their dot with an eligible U.S.-issued card and U.S. billing address as access rolls out. |
-| Email address changes in Admin Console | November 12, 2026 | Global admins can change email addresses for eligible non-SCIM users on verified domains. |
-| ChatGPT Plus for veterans and servicemembers | November 11, 2026 | OpenAI reported that more than 20,000 transitioning servicemembers and veterans had claimed a free year of ChatGPT Plus over the previous year. |
-| GPT-6 Luna regional inference | November 10, 2026 | GPT-6 Luna inference residency became generally available in India, Japan, and Australia for organizations with approved, active Zero Data Retention. |
-| Advanced and Standard Voice retirement announced | November 10, 2026 | OpenAI scheduled both ChatGPT voice modes for retirement on December 11, 2026. |
-| Businesses in ChatGPT | November 10, 2026 | Business Hub beta adds verified profiles, product feeds, and aggregated insights; Business Agents start with eligible U.S. businesses. |
-| ChatGPT Enterprise in AWS Marketplace | November 9, 2026 | Organizations can purchase ChatGPT Enterprise through AWS and apply eligible spending toward AWS commitments. |
-| Control Room | November 9, 2026 | OpenAI describes its deployed research safety system, which stops model output within 35 seconds of an intervention instruction. |
-| GPT-6 Cyber | November 5, 2026 | Cybersecurity model for authorized vulnerability research, initially available in the API and Codex to select approved Daybreak Red customers. |
-| Images 2.6 | November 4, 2026 | Faster image generation, GIFs, and API editing controls across ChatGPT, Codex, and the API. |
-| Daybreak Red in AWS GovCloud | November 4, 2026 | Approved customers can access GPT-5.6 Cyber through Amazon Bedrock in AWS GovCloud (US-East). |
-| GPT-6 Rosalind Research | October 30, 2026 | Limited rollout for approved life sciences Research customers in Work, Codex, and the API. |
-| Updated Model Spec | October 29, 2026 | Behavior guidance reorganized around human intent, harm minimization, honesty, human agency, and care. |
-| GPT-6 Chat behavior update | October 29, 2026 | More concise responses and less flattery for Free, Go, logged-out users, and the Plus/Pro fallback. |
-| GPT-6.1 Terra | October 26, 2026 | Visual reasoning, computer use, and writing at $1 input and $5 output per million API tokens. |
-| AI scientific results and academic collaborations | October 26, 2026 | OpenAI shared results on local smoothing, the Exponential Time Hypothesis, and quantum field theory for expert examination. |
-| OpenAI Signals work-activity data | October 26, 2026 | Public data spans 165 work activities across nearly 100 countries, from Q1 2025 through Q3 2026. |
-| Frontier training containment update | October 23, 2026 | OpenAI described offline research environments, agent red-teaming, and fixes to isolation weaknesses. |
-| Decisions API general availability | October 22, 2026 | GPT-6 Luna decisions leave beta with caching and GPT-Live integration. |
-| OpenAI models announced for Google Cloud | October 21, 2026 | Model Garden integration announced; general availability planned in the coming weeks. |
-| Locked chats | October 20, 2026 | PIN or device authentication protects selected chats; rollout spans consumer, Business, Enterprise, and Edu plans. |
-| 12-hour API prompt caching | October 20, 2026 | Optional longer caching for reused context; cache writes cost 2.5 times the uncached input-token rate. |
-| Orchestra Bio acquisition | October 20, 2026 | OpenAI brings Orchestra's drug-development team and platform together with Rosalind. |
-| Low-resource coding research | October 19, 2026 | MultiLangBench and COBOL migration evaluations report stronger results from existing GPT-6 models. |
-| ChatGPT Slides | October 16, 2026 | Collaborative presentations in Space for eligible Pro, Business, and Enterprise users. |
-| GPT-6 Pro update | October 16, 2026 | Faster Chat responses, improved plugin and tool use, and parallel agents for eligible Pro users. |
-| Prompt-to-voice and new API voices | October 16, 2026 | All API customers can create GPT-Live voices from text; nine natural voices also join the API. |
-| Agents API artifacts and Ultrafast | October 16, 2026 | Hosted sandboxes gain document tools; supported models can use Ultrafast. |
-| GPT-Live Decisions integration | October 15, 2026 | Native delegation connects live speech with typed decisions. |
-| Rosalind Academic Plan | October 15, 2026 | Sponsored seats and trusted access to GPT-Rosalind for eligible U.S. university labs. |
-| Chrome tab access and computer use | October 15, 2026 | Chat reads open tabs for answers; Work controls tabs for tasks and tab organization. |
-| GPT-Live-1.1 and Quip in ChatGPT Voice | October 15, 2026 | GPT-Live-1.1 and its smaller Quip variant began rolling out in ChatGPT Voice. |
-| AI for Educators in Brazilian Portuguese | October 15, 2026 | Free teacher training on OpenAI Academy. |
-| ChatGPT Sites creation limits | October 15, 2026 | Plus and Pro lose fixed site-count caps; usage and storage limits remain. |
-| GPT-6.1 Sol Ultrafast in the API | October 8, 2026 | Faster output-token generation in the Responses API for all API users; supports global processing and U.S. and EU data residency. |
-| Faster steering in Codex | October 8, 2026 | Desktop rollout lets Codex incorporate follow-up instructions sooner during a running task. |
-| GPT-6 with Intelligent UI | October 7, 2026 | Interactive Chat responses; paid-plan rollout begins October 7, with Free and Go expansion from October 8. |
-| Teen study tools and College Planner | October 7, 2026 | Flashcards and quizzes; College Planner coming soon for an initial U.S. grades 10–12 experience. |
-| Decisions API beta | October 6, 2026 | GPT-6 Luna API for probabilities, choices, and scores from text and images. |
-| ChatGPT audio uploads | October 6, 2026 | Paid access to transcription, summaries, and questions about uploaded recordings. |
-| EU text watermarking | October 5, 2026 | API opt-in for select models; eligible EU ChatGPT and Codex rollout planned over the coming weeks. |
-| ChatGPT visual ads and measurement | October 5, 2026 | Visual ad test planned in the U.S. later in October; expanded measurement and brand suitability tools. |
-| Finances for Free and Go | October 2, 2026 | U.S. rollout on web, iOS, and Android with connected financial accounts. |
-| Shopping try-on and Favorites | October 1, 2026 | Virtual try-on for clothes and accessories, plus saved products and folders on mobile and web. |
-| ChatGPT camera Scan mode | October 1, 2026 | iOS rollout combines multiple document pages into one PDF. |
-| GPT-6.1 Sol | September 29, 2026 | Upgrade to GPT-6 Sol for coding, computer use, professional work, and factual accuracy; available in ChatGPT Work, Codex, and the API. |
-| Dots | September 29, 2026 | Always-on GPT-6 Astra agents with a cloud computer, connected apps, and user controls. |
-| ChatGPT Space | September 29, 2026 | Shared pages and files for collaboration with teammates, ChatGPT, Codex, and dots on eligible plans. |
-| GPT-6 Astra Ultrafast and Pro 500 | September 29, 2026 | Premium speed tier for eligible API and Pro 500 or Enterprise users; Pro 500 costs $500 per month. |
-| Team Tasks | September 29, 2026 | Shared scheduled or event-triggered work through a team service account and approved connections. |
-| DevDay developer and plugin updates | September 29, 2026 | Agents API computer use, cloud Codex, Codex Security Cloud, plugin extensions, and Sites plugin hosting. |
-| Sign in with ChatGPT and Marketplace | September 29, 2026 | Eligible Plus and Pro users can use plan allowances in participating apps; eligible enterprises can apply commitments to partner products. |
-| GPT-6 Sol and GPT-6 Luna | September 22, 2026 | Faster, lower-cost GPT-6 models for professional work, coding, computer use, and high-volume applications. |
-| Agents API | September 10, 2026 | Public beta API for cloud agents with OpenAI's managed Codex harness, sandboxes, tools, and optional subagents. |
-| GPT-Live-1 in the API | September 10, 2026 | Full-duplex voice model for natural voice agents, available at $0.05 per minute for the front-end voice layer. |
-| ChatGPT for Financial Services | September 10, 2026 | Tailored ChatGPT Work experience for eligible financial institutions, with GPT-6 Astra, financial data, and enterprise controls. |
-| Data agent in ChatGPT Work | September 10, 2026 | Plugin that connects approved company data to analysis, interactive dashboards, and approved actions. |
-| ChatGPT Images 2.5 | September 8, 2026 | New image model with sharper details, faster generation, more precise editing, Sketch, templates, image comments, and prompt sharing. |
-| ChatGPT for Teens | August 18, 2026 | Learning-focused ChatGPT experience for teens with stronger default protections, parent controls, and healthy-use features. |
-| GPT-5.6 Sol Ultrafast mode preview | August 14, 2026 | Preview mode that runs GPT-5.6 Sol at up to 14 times the speed. |
-| ChatGPT Computer History | August 14, 2026 | Optional macOS desktop feature that turns activity across selected apps and websites into memories and a timeline for future interactions. |
-| GPT-5.6-Cyber | August 10, 2026 | Cybersecurity-specific model for approved Daybreak Red users conducting advanced, authorized security work. |
-| GPT-5.6 Sol, Terra, and Luna | June 27, 2026 | Limited preview of the GPT-5.6 series, with Sol as the flagship model, Terra for balanced work, and Luna for fast lower-cost work. |
-| GPT-5.5 | April 23, 2026 | Frontier model for coding, research, computer use, documents, spreadsheets, and long-running work. |
-| ChatGPT Images 2.0 | April 21, 2026 | New ChatGPT image generation experience and model generation. |
-| GPT-5.4 mini and nano | March 17, 2026 | Smaller GPT-5.4 models for faster and lower-cost workloads. |
-| GPT-5.4 | March 5, 2026 | Frontier model for professional work across reasoning, coding, agents, and tool use. |
-| GPT-5.3-Codex-Spark | February 12, 2026 | Ultra-fast research preview model for real-time coding in Codex. |
-| GPT-5.3-Codex | February 5, 2026 | Agentic coding model for professional software and computer-based work. |
-| GPT-5.2-Codex | December 18, 2025 | Agentic coding model for complex software engineering and defensive cybersecurity. |
-| GPT Image 1.5 | December 16, 2025 | Improved ChatGPT Images model with faster generation and stronger editing. |
-| GPT-5.2 | December 11, 2025 | Frontier model series for professional knowledge work and long-running agents. |
-| GPT-5.1 | November 12, 2025 | ChatGPT update with GPT-5.1 Instant and GPT-5.1 Thinking. |
-| Sora 2 | September 30, 2025 | Video and audio generation model with stronger physics, realism, and control. |
-| GPT-5 | August 7, 2025 | Unified GPT-5 system for ChatGPT and developers. |
-| Codex | May 16, 2025 | Cloud-based software engineering agent. |
-| OpenAI o3 and o4-mini | April 16, 2025 | Reasoning models with tool use across ChatGPT. |
-| GPT-4.1 | April 14, 2025 | API model series for coding, instruction following, and long context. |
-| 4o image generation | March 25, 2025 | Native image generation in GPT-4o and ChatGPT. |
-| GPT-4.5 | February 27, 2025 | Research preview of a larger GPT model for chat. |
-| OpenAI o3-mini | January 31, 2025 | Cost-efficient reasoning model for STEM, coding, and math. |
-| ChatGPT search | October 31, 2024 | Web search experience inside ChatGPT. |
-| Canvas | October 3, 2024 | Separate workspace for writing and coding with ChatGPT. |
-| OpenAI o1-preview | September 12, 2024 | First public reasoning model series from OpenAI. |
-| GPT-4o | May 13, 2024 | Omni model for text, audio, vision, and real-time interaction. |
-| ChatGPT plugins | March 23, 2023 | Early tool system for ChatGPT, later deprecated. |
-| GPT-4 | March 14, 2023 | Large multimodal model with text and image input. |
-| ChatGPT Plus | February 1, 2023 | Paid ChatGPT subscription plan. |
-| ChatGPT | November 30, 2022 | Public research preview of ChatGPT. |
-| GPT-3 | May 28, 2020 | 175B-parameter language model for few-shot learning. |
-| GPT-2 | February 14, 2019 | Large unsupervised language model and staged release milestone. |
-| GPT-1 | June 11, 2018 | Early generative pre-training system for language understanding. |
+| Model | Release Date | Key Change |
+|---|---|---|
+| GPT-6.2 Cyber | December 21, 2026 | Helped selected Daybreak Red customers review vulnerabilities and validate patches. |
+| GPT-Ada | December 21, 2026 | Debuted by invitation through Voyager with text, image, and audio input. |
+| GPT-Live-1.2 | December 18, 2026 | Added live camera and screen input to mobile voice chats. |
+| GPT-Live-1.2 Quip | December 18, 2026 | Provided audio-only conversations for Free and Go users. |
+| GPT-6 Cyber | November 5, 2026 | Debuted in the API and Codex for approved Daybreak Red customers. |
+| GPT-Image-2.6 Flare | November 4, 2026 | Generated images quickly and improved professional layouts. |
+| GPT-Image-2.6 Sunburst | November 4, 2026 | Improved detail and consistency across image edits. |
+| GPT-6 Rosalind Research | October 30, 2026 | Began a limited rollout for life sciences research. |
+| GPT-Live-1.1 | October 15, 2026 | Improved accents in multilingual voice conversations. |
+| GPT-Live-1.1 Quip | October 15, 2026 | Offered a smaller voice model for ChatGPT. |
+| GPT-Live-1 | September 10, 2026 | Let voice agents speak and listen at the same time in the API. |
+| GPT-Image-2.5 Flare | September 8, 2026 | Powered everyday image generation and editing in the API. |
+| GPT-Image-2.5 Sunburst | September 8, 2026 | Gave developers finer control over image edits. |
+| GPT-5.6-Cyber | August 10, 2026 | Introduced a model for authorized security research through Daybreak Red. |
+| ChatGPT Images 2.0 | April 21, 2026 | Improved image editing and layouts with complex visual instructions. |
+| GPT-5.3-Codex-Spark | February 12, 2026 | Previewed real-time coding in Codex. |
+| GPT-5.3-Codex | February 5, 2026 | Handled long coding and computer tasks in Codex. |
+| GPT-5.2-Codex | December 18, 2025 | Focused on software engineering and defensive security work. |
+| GPT Image 1.5 | December 16, 2025 | Generated images faster and followed editing instructions more closely. |
+| Sora 2 | September 30, 2025 | Generated video with synchronized audio. |
 
 ## Full Timeline
 
@@ -336,7 +230,7 @@ Last updated: December 24, 2026
 | September 29, 2026 | OpenAI released [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/) in ChatGPT Work, Codex, and the API, with stronger coding, computer-use, professional-work, and factuality results than GPT-6 Sol. |
 | September 29, 2026 | OpenAI began rolling out [dots](https://openai.com/index/introducing-dots/), ongoing GPT-6 Astra agents with a cloud computer, connected apps, and user controls. |
 | September 29, 2026 | [Space](https://chatgpt.com/features/space/) replaced Library for eligible plans, adding shared pages, files, and collaboration with ChatGPT, Codex, and dots. |
-| September 29, 2026 | [DevDay](https://openai.com/index/devday-2026-recap/) brought Astra Ultrafast, computer use in the Agents API, Codex Security Cloud, plugin extensions, and Sites plugin hosting. GPT-6.1 Sol Ultrafast followed in the API on October 8. |
+| September 29, 2026 | [DevDay](https://openai.com/index/devday-2026-recap/) brought GPT-6 Astra Ultrafast for select API, Pro 500, and Enterprise users, computer use in the Agents API, Codex Security Cloud, plugin extensions, and Sites plugin hosting. GPT-6.1 Sol Ultrafast followed in the API on October 8. |
 | September 29, 2026 | OpenAI introduced [Sign in with ChatGPT](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites), the $500 monthly [Pro 500](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) plan, and an [enterprise Marketplace](https://openai.com/business/marketplace/). |
 | September 22, 2026 | OpenAI released [GPT-6 Sol and GPT-6 Luna](https://openai.com/index/introducing-gpt-6-sol-and-luna/) in ChatGPT Work, Codex, and the API. At launch, Free and Go users could access Luna in the desktop app; standard Chat versions followed in October. |
 | September 10, 2026 | OpenAI introduced the [Agents API](https://openai.com/index/introducing-the-agents-api/) in public beta. It gives developers managed access to the Codex harness, long-running sessions, tools, sandboxes, and optional subagents. |
@@ -345,16 +239,22 @@ Last updated: December 24, 2026
 | September 10, 2026 | OpenAI introduced a [Data agent](https://openai.com/index/put-data-to-work/) for ChatGPT Work. It connects to approved company data, builds interactive dashboards, and can take approved actions through connected tools. |
 | September 10, 2026 | OpenAI described how César de la Fuente's lab uses [Codex and ChatGPT](https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials/) to support research into potential antimicrobial molecules from genome and protein datasets. |
 | September 8, 2026 | OpenAI introduced [ChatGPT Images 2.5](https://openai.com/index/introducing-chatgpt-images-2-5/), with sharper details, more precise multi-turn editing, and up to 50% lower generation latency than Images 2.0. ChatGPT adds Sketch, templates, image comments, and optional prompt sharing. OpenAI also released GPT-Image-2.5 Flare and GPT-Image-2.5 Sunburst in the API. |
+| September 3, 2026 | OpenAI began a limited rollout of GPT-6 Astra for computer use, browsing, and software engineering. |
+| September 3, 2026 | Daybreak for Frontline Defenders: $1 billion commitment for subsidized Daybreak access, training, technical support, and partnerships for defenders of essential services. |
+| September 1, 2026 | ChatGPT for Healthcare connections: Epic integration and a Healthcare Public Data plugin for authorized patient context and structured information from nine official sources. |
 | August 25, 2026 | ChatGPT Work added support for websites that require sign-in on web and mobile. The user completes the sign-in without ChatGPT seeing the username or password. |
 | August 25, 2026 | Plus and Pro users gained tasks that can respond to changes in Slack, Gmail, and GitHub. Tasks began rolling out to Free users with a three-task limit, and users can share tasks for others to customize. |
 | August 25, 2026 | ChatGPT Business added Premium seats with five times the usage of Standard seats and no five-hour usage limit. Premium costs $100 per user per month with annual billing or $125 with monthly billing. |
 | August 18, 2026 | OpenAI introduced [ChatGPT for Teens](https://openai.com/index/chatgpt-for-teens/), a learning-focused experience with Study Mode, responsible homework reminders, stronger age-appropriate protections, parent controls, and healthy-use features. |
-| August 14, 2026 | ChatGPT introduced Computer History in the macOS desktop app. The optional feature turns activity across selected apps and websites into memories and a timeline that ChatGPT and Codex can reference later. |
-| August 14, 2026 | OpenAI previewed Ultrafast mode for GPT-5.6 Sol at up to 14 times the speed. |
+| August 13, 2026 | ChatGPT introduced Computer History in the macOS desktop app. The optional feature turns activity across selected apps and websites into memories and a timeline that ChatGPT and Codex can reference later. |
+| August 13, 2026 | OpenAI previewed Ultrafast mode for GPT-5.6 Sol at up to 14 times the speed. |
 | August 10, 2026 | OpenAI introduced GPT-5.6-Cyber through Daybreak Red for approved defenders conducting advanced vulnerability research, exploit validation, and authorized security testing. The expanded Daybreak program also added Daybreak Blue access to GPT-5.6 Sol for defensive security work. |
+| August 6, 2026 | GPT-5.6 Sol and Luna in ChatGPT: More focused GPT-5.6 Sol answers for Plus and Pro users, plus broader GPT-5.6 Luna access and unlimited text chats for Free and Go users. |
+| July 22, 2026 | OpenAI Presence: Enterprise product for deploying and improving voice and chat agents under company policies, permissions, and approval controls. |
 | June 27, 2026 | OpenAI began a limited preview of the GPT-5.6 series: Sol, its flagship model; Terra, a balanced model for everyday work; and Luna, a fast and affordable model. Initial access is through the API and Codex for selected trusted partners. |
 | April 24, 2026 | GPT-5.5 and GPT-5.5 Pro became available in the API. |
-| April 23, 2026 | GPT-5.5 launched for advanced coding, research, computer use, knowledge work, and agentic workflows. |
+| April 23, 2026 | GPT-5.5 launched in ChatGPT and Codex for coding, research, computer use, and long-running tasks. |
+| April 23, 2026 | GPT-5.5 Pro began rolling out in ChatGPT for Pro, Business, and Enterprise users. |
 | April 21, 2026 | ChatGPT Images 2.0 launched as a new image generation experience. |
 | March 17, 2026 | GPT-5.4 mini and GPT-5.4 nano launched for faster and lower-cost use cases. |
 | March 5, 2026 | GPT-5.4 launched in ChatGPT, the API, and Codex for professional work. |
@@ -363,6 +263,7 @@ Last updated: December 24, 2026
 | December 18, 2025 | GPT-5.2-Codex launched for agentic coding and cybersecurity-related software work. |
 | December 16, 2025 | GPT Image 1.5 launched through the new ChatGPT Images experience. |
 | December 11, 2025 | GPT-5.2 launched for professional knowledge work and long-running agents. |
+| November 19, 2025 | GPT-5.1 Pro began rolling out to ChatGPT Pro subscribers. |
 | November 13, 2025 | GPT-5.1 became available for developers in the API. |
 | November 12, 2025 | GPT-5.1 launched in ChatGPT as GPT-5.1 Instant and GPT-5.1 Thinking. |
 | September 30, 2025 | Sora 2 launched as a video and audio generation model. |
@@ -373,18 +274,21 @@ Last updated: December 24, 2026
 | March 25, 2025 | OpenAI introduced native image generation in GPT-4o. |
 | February 27, 2025 | GPT-4.5 launched as a research preview of a larger GPT model for chat. |
 | January 31, 2025 | OpenAI o3-mini launched as a smaller reasoning model for STEM, math, and coding. |
+| December 5, 2024 | OpenAI released o1 in ChatGPT. |
 | October 31, 2024 | ChatGPT search launched for web answers with source links. |
 | October 3, 2024 | Canvas launched as a separate workspace for writing and coding with ChatGPT. |
-| September 12, 2024 | OpenAI introduced o1-preview, the first model in its reasoning series. |
+| September 12, 2024 | OpenAI introduced o1-preview and o1-mini for reasoning tasks. |
+| July 18, 2024 | OpenAI released GPT-4o mini for low-cost text and image processing. |
 | May 13, 2024 | GPT-4o launched as a faster omni model for text, audio, vision, and real-time interaction. |
+| November 6, 2023 | OpenAI introduced GPT-4 Turbo in preview with a 128K context window. |
 | July 2023 | GPT-4 API access became generally available to paying API customers. |
 | March 23, 2023 | ChatGPT plugins launched as an early way for ChatGPT to use tools and external services. |
 | March 14, 2023 | GPT-4 launched as a multimodal model with text and image input. |
 | February 1, 2023 | ChatGPT Plus launched as a paid subscription plan. |
 | November 30, 2022 | ChatGPT launched as a public research preview. |
-| May 2020 | GPT-3 was introduced as a 175B-parameter language model that showed strong few-shot learning. |
-| February 2019 | GPT-2 was introduced as a larger unsupervised language model. OpenAI used a staged release process because of misuse concerns. |
-| June 2018 | OpenAI published the first GPT research system through work on generative pre-training for language understanding. |
+| May 28, 2020 | OpenAI published its study of few-shot learning with GPT-3, a 175-billion-parameter model. |
+| February 14, 2019 | GPT-2 was introduced as a larger unsupervised language model. OpenAI used a staged release process because of misuse concerns. |
+| June 11, 2018 | OpenAI published its first GPT paper on generative pretraining and supervised fine-tuning. |
 
 ## Latest ChatGPT, API, and OpenAI Updates
 
@@ -1093,4 +997,3 @@ This repository is an independent timeline resource. It is not affiliated with O
 ## License
 
 This repository is available under the MIT License.
-
